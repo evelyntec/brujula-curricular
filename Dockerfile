@@ -4,7 +4,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
-COPY buscador.py main.py ./
+COPY buscador.py main.py telegram_bot.py ./
 COPY datos ./datos
 COPY static ./static
 # Cloud Run entrega el puerto en la variable PORT (8080 por defecto)

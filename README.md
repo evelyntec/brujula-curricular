@@ -13,6 +13,7 @@ los objetivos relacionados, sus indicadores de evaluación y la página del prog
   el texto oficial siempre sale del índice, nunca del modelo.
 - **Modo «ver cómo busca»**: muestra los términos interpretados, el puntaje de cada objetivo y los tiempos.
 - **Funciona aunque la IA no esté disponible**: sin clave o sin cupo, sigue siendo un buscador completo.
+- **Brújula de bolsillo en Telegram**: el mismo buscador como bot, para preguntar desde el celular.
 
 ## 🏗️ Arquitectura
 
@@ -20,6 +21,7 @@ los objetivos relacionados, sus indicadores de evaluación y la página del prog
 datos/curriculo.json   ← índice de OA e indicadores (extraído de los programas oficiales)
 buscador.py            ← BM25 en Python puro + sinónimos docentes + detección de curso
 main.py                ← API (FastAPI): /api/buscar, /api/progresion, /api/explicar (streaming), /api/estado
+telegram_bot.py        ← bot de Telegram «Brújula de bolsillo» (webhook en /telegram/webhook)
 static/index.html      ← interfaz (HTML, CSS y JavaScript sin dependencias)
 herramientas/          ← extraer.py (PDF → índice) y verificar.py (índice vs. PDF)
 pruebas/               ← pruebas automáticas (pytest)
@@ -43,6 +45,16 @@ Abre <http://localhost:8080>. Para activar la explicación con IA, define antes 
 | `GEMINI_MODELOS` | Modelos a probar, en orden. | `gemini-3.1-flash-lite,gemini-3.5-flash,gemini-3.5-flash-lite` |
 | `LIMITE_VISITANTE` | Explicaciones por visitante cada 10 minutos. | `6` |
 | `LIMITE_MINUTO` / `LIMITE_DIA` | Topes globales, pensados para el nivel gratuito de Gemini. | `4` / `250` |
+| `TELEGRAM_TOKEN` | Token del bot (lo entrega @BotFather). Sin él, el bot queda apagado. | — |
+| `URL_PUBLICA` | Dirección pública del servicio, para registrar el webhook de Telegram. | la del servicio en Cloud Run |
+| `LIMITE_TELEGRAM` | Explicaciones por persona en Telegram cada 10 minutos. | `5` |
+
+## 🤖 Brújula de bolsillo (Telegram)
+
+Al arrancar con `TELEGRAM_TOKEN`, el servidor registra solo su webhook, los comandos (/start, /ayuda, /acerca) y la descripción del bot.
+Telegram firma cada aviso con una clave derivada del token, y el servidor rechaza los que no la traen.
+El bot responde solo en chats privados, usa los mismos topes de Gemini que la web y no guarda mensajes ni datos de quienes escriben:
+el límite por persona se lleva en memoria con un resumen (hash) que cambia en cada reinicio.
 
 ## 🧪 Pruebas y verificación
 
