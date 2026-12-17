@@ -1,0 +1,1608 @@
+{
+ "fuente": "Programas de Estudio de Matemática, 5° a 8° básico. Ministerio de Educación de Chile (Unidad de Currículum y Evaluación).",
+ "nota": "Texto de los Objetivos de Aprendizaje e indicadores de evaluación extraído de los programas oficiales. Las páginas corresponden al PDF de cada programa.",
+ "oa": [
+  {
+   "id": "5-OA01",
+   "curso": 5,
+   "oa": 1,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Representar y describir números naturales de hasta más de 6 dígitos y menores que 1 000 millones:\n• identificando el valor posicional de los dígitos\n• componiendo y descomponiendo números naturales en forma estándar y expandida\n• aproximando cantidades\n• comparando y ordenando números naturales en este ámbito numérico\n• dando ejemplos de estos números naturales en contextos reales",
+   "indicadores": [
+    "Describen el significado de cada dígito de un número determinado.",
+    "Dan ejemplos de números grandes utilizados en medios impresos o electrónicos.",
+    "Aproximan números, usando el valor posicional. Por ejemplo: aproximan 43 950 a la unidad de mil más cercana.",
+    "Expresan un número dado en notación expandida. Por ejemplo: expresan 53 657 en la forma. 5 X 10 000 + 3 x 1 000 + 6 x 100 + 5 x 10 + 7.",
+    "Escriben en notación estándar el numeral representado en notación expandida.",
+    "Explican y muestran el significado de las cifras en números cuyas cifras se repiten. Por ejemplo, en 555 555, explican que el primer número representa 5 centenas de mil, que el segundo número representa 5 decenas de mil, etc.",
+    "Explican, por medio de ejemplos, estrategias para comparar números .",
+    "Ordenan números de manera creciente y decreciente.",
+    "Explican el orden de números, empleando el valor posicional.",
+    "Dividen en partes iguales tramos de la recta numérica. Por ejemplo: entre 100 000 y 1 000 000.",
+    "Identifican el primer, segundo, tercer,... término en secuencias ordenadas.",
+    "Intercalan números entre números en la recta numérica. Por ejemplo: intercalan dos números entre 10 000 y 10 004 en la recta numérica."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 56
+  },
+  {
+   "id": "5-OA02",
+   "curso": 5,
+   "oa": 2,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Aplicar estrategias de cálculo mental para la multiplicación:\n• anexar ceros cuando se multiplica por un múltiplo de 10\n• doblar y dividir por 2 en forma repetida\n• usando las propiedades conmutativa, asociativa y distributiva",
+   "indicadores": [
+    "Determinan productos cuando uno de los factores es múltiplo de 10, 100 o 1 000.",
+    "Calculan multiplicaciones, aplicando mitades y dobles. Por ejemplo: 34 · 5 = 17 · 10.",
+    "Calculan multiplicaciones, aplicando repetidamente dobles y mitades. Por ejemplo: 12 · 25 = 6 · 50 = 3 · 100.",
+    "Aplican la propiedad distributiva en multiplicaciones, descomponiendo en múltiplos de 10. Por ejemplo 102 · 4 = (100 + 2) · 4 = 100 · 4 + 2 · 4.",
+    "Doblan multiplicaciones dadas para realizar multiplicaciones. Por ejemplo: para calcular 12 x 3, piensan en 6x3 y la doblan.",
+    "Usan las propiedades conmutativa y asociativa para multiplicar números. Por ejemplo: 25 · (3 · 4) = 25 · (4 · 3) = (25 · 4) · 3 = 100 · 3 = 300."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 57
+  },
+  {
+   "id": "5-OA03",
+   "curso": 5,
+   "oa": 3,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden la multiplicación de números naturales de dos dígitos por números naturales de dos dígitos:\n• estimando productos\n• aplicando estrategias de cálculo mental\n• resolviendo problemas rutinarios y no rutinarios aplicando el algoritmo",
+   "indicadores": [
+    "Aplican redondeo para estimar productos y emplean la calculadora para comprobar la estimación dada. Por ejemplo, 42 · 58 ≈ 40 · 60 = 2 400, y usan la calculadora para comprobar este resultado.",
+    "Aplican la propiedad distributiva para multiplicar números. Por ejemplo: 12 · 50 = (10 + 2) · 50 = 10 · 50 + 2 · 50 = 500 + 100 = 600.",
+    "Usan propiedades del cálculo mental, como las propiedades conmutativa y asociativa, para multiplicar números. Por ejemplo: 25 · 68 = 25 · (17 · 4) = 25 · ( 4 · 17) = (25 · 4) · 17 = 100 · 17 = 1700.",
+    "Muestran los pasos que se debe dar para multiplicar números de dos dígitos por 11, 12, ... 19, usando bloques de base diez, y registran el proceso simbólicamente.",
+    "Resuelven multiplicaciones en el contexto de problemas rutinarios y no rutinarios, usando el algoritmo de la multiplicación."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 57
+  },
+  {
+   "id": "5-OA04",
+   "curso": 5,
+   "oa": 4,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden la división con dividendos de tres dígitos y divisores de un dígito:\n• interpretando el resto\n• resolviendo problemas rutinarios y no rutinarios que impliquen divisiones",
+   "indicadores": [
+    "Modelan la división como el proceso de reparto equitativo, usando bloques de base diez, y registran los resultados de manera simbólica.",
+    "Explican el resto de una división en términos del contexto.",
+    "Ignoran el resto de divisiones en el contexto de situaciones. Por ejemplo: determinan que 5 equipos de 4 personas cada uno se pueden formar con 22 personas.",
+    "Redondean cocientes.",
+    "Expresan restos como fracciones.",
+    "Expresan restos como decimales.",
+    "Resuelven un problema no rutinario de división en contexto, usando el algoritmo y registrando el proceso."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 58
+  },
+  {
+   "id": "5-OA05",
+   "curso": 5,
+   "oa": 5,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Realizar cálculos que involucren las cuatro operaciones, aplicando las reglas relativas a paréntesis y la prevalencia de la multiplicación y la división por sobre la adición y la sustracción cuando corresponda.",
+   "indicadores": [
+    "Realizan operaciones combinadas de sumas y restas.",
+    "Realizan operaciones combinadas de sumas y restas que involucran paréntesis.",
+    "Calculan expresiones desconocidas en igualdades en que intervienen sumas y restas.",
+    "Resuelven sumas y/o restas de multiplicaciones y/o divisiones.",
+    "Aplican reglas de paréntesis en la operatoria con expresiones numéricas."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 58
+  },
+  {
+   "id": "5-OA06",
+   "curso": 5,
+   "oa": 6,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Resolver problemas rutinarios y no rutinarios que involucren las cuatro operaciones y combinaciones de ellas:\n• que incluyan situaciones con dinero\n• usando la calculadora y el computador en ámbitos numéricos superiores al 10 000",
+   "indicadores": [
+    "Seleccionan y usan una estrategia para estimar la solución de un problema dado.",
+    "Demuestran que la solución aproximada a un problema no rutinario dado, no requiere de una respuesta exacta.",
+    "Determinan respuestas aproximadas.",
+    "Estiman la solución de un problema dado y lo resuelven.",
+    "Resuelven problemas matemáticos relativos a cálculos de números, usando la calculadora.",
+    "Identifican qué operación es necesaria para resolver un problema dado y lo resuelven.",
+    "Determinan lo razonable de una respuesta a un problema no rutinario.",
+    "Evalúan la solución de un problema en su enunciado.",
+    "Explican la estrategia utilizada para resolver un problema."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 59
+  },
+  {
+   "id": "5-OA07",
+   "curso": 5,
+   "oa": 7,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Demostrar que comprenden las fracciones propias:\n• representándolas de manera concreta, pictórica y simbólica\n• creando grupos de fracciones equivalentes – simplificando y amplificando – de manera concreta, pictórica y simbólica, de forma manual y/o con software educativo\n• comparando fracciones propias con igual y distinto denominador de manera concreta, pictórica y simbólica",
+   "indicadores": [
+    "Representan una fracción propia en cuadrículas, en superficies de círculos, en ángulos en círculos. Por ejemplo, representan la fracción 2/3 en cuadrículas, coloreando dos de tres cuadrados; en superficies en el círculo, dividiendo esa superficie en tres partes iguales y coloreando dos de esas superficies, y en ángulos, marcando 240° en el círculo.",
+    "Explican que una fracción admite distintas representaciones.",
+    "Reconocen la unidad en superficies de círculos, en cuadrículas, en ángulos en el círculo y en la recta numérica, y que una fracción representa una parte de esa unidad.",
+    "Crean un conjunto de fracciones equivalentes y explican por qué una fracción tiene muchas fracciones equivalentes a ella, usando materiales concretos.",
+    "Comparan fracciones propias en la recta numérica de igual y distinto denominador."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 118
+  },
+  {
+   "id": "5-OA08",
+   "curso": 5,
+   "oa": 8,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Demostrar que comprenden las fracciones impropias de uso común de denominadores 2, 3, 4, 5, 6, 8, 10, 12 y los números mixtos asociados:\n• usando material concreto y pictórico para representarlas, de manera manual y/o con software educativo\n• identificando y determinando equivalencias entre fracciones impropias y números mixtos\n• representando estas fracciones y estos números mixtos en la recta numérica",
+   "indicadores": [
+    "Explican por qué las fracciones equivalentes representan la misma cantidad.",
+    "Formulan una regla para desarrollar un conjunto de fracciones equivalentes.",
+    "Demuestran de manera pictórica que dos fracciones equivalentes se han amplificado o simplificado.",
+    "Emplean simplificaciones o amplificaciones para convertir fracciones de distinto denominador en fracciones equivalentes de igual denominador."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 118
+  },
+  {
+   "id": "5-OA09",
+   "curso": 5,
+   "oa": 9,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Resolver adiciones y sustracciones con fracciones propias con denominadores menores o iguales a 12:\n• de manera pictórica y simbólica\n• amplificando o simplificando",
+   "indicadores": [
+    "Transforman fracciones de distinto denominador en fracciones equivalentes de igual denominador en sumas y restas, de manera pictórica.",
+    "Transforman fracciones de distinto denominador en fracciones equivalentes de igual denominador en sumas o restas de ellas, amplificando o simplificando.",
+    "Determinan sumas y restas de fracciones de igual denominador.",
+    "Determinan sumas y restas de fracciones de distinto denominador.",
+    "Resuelven problemas que involucran sumas o restas de fracciones y determinan si la solución es razonable."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 119
+  },
+  {
+   "id": "5-OA10",
+   "curso": 5,
+   "oa": 10,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Determinar el decimal que corresponde a fracciones con denominador 2, 4, 5 y 10.",
+   "indicadores": [
+    "Escriben el decimal que corresponde a una representación pictórica de una parte de una superficie en cuadrículas; de ángulos en círculos; de una parte de una superficie en círculos, y de una parte de la recta numérica.",
+    "Describen el valor de cada cifra en un decimal dado.",
+    "Representan de manera pictórica decimales asociados a fracciones de denominador 2, 4, 5 y 10. Por ejemplo, representan los decimales asociados a las fracciones 1/2, 1/4 y 2/5 de manera pictórica.",
+    "Escriben en forma de decimal números dados en forma fraccionaria con denominadores 2, 4, 5 y 10.",
+    "Expresan una representación pictórica en forma decimal y fraccionaria."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 119
+  },
+  {
+   "id": "5-OA11",
+   "curso": 5,
+   "oa": 11,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Comparar y ordenar decimales hasta la milésima.",
+   "indicadores": [
+    "Ordenan decimales hasta la cifra de las décimas en la recta numérica.",
+    "Ordenan decimales hasta la cifra de las milésimas, explicando el procedimiento empleado por medio de ejemplos.",
+    "Explican por qué son iguales los decimales cuyas cifras de las décimas son iguales y distintas de cero, y cuyas cifras de las centésimas y milésimas son cero. Por ejemplo, por qué son iguales 0,4; 0,40; 0,400.",
+    "Ordenan números decimales, aplicando la estrategia del valor posicional."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 120
+  },
+  {
+   "id": "5-OA12",
+   "curso": 5,
+   "oa": 12,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Resolver adiciones y sustracciones de decimales, empleando el valor posicional hasta la milésima.",
+   "indicadores": [
+    "Explican por qué se debe mantener la posición de las cifras decimales en sumas y restas de decimales.",
+    "Corrigen errores en la ubicación de decimales en sumas y restas de ellos. Por ejemplo, ubican de manera correcta las cifras de las décimas y centésimas en sumas y restas de decimales.",
+    "Usan estrategias de estimación para predecir sumas y restas de decimales."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 120
+  },
+  {
+   "id": "5-OA13",
+   "curso": 5,
+   "oa": 13,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 3,
+   "texto": "Resolver problemas rutinarios y no rutinarios, aplicando adiciones y sustracciones de fracciones propias o decimales hasta la milésima.",
+   "indicadores": [
+    "Resuelven problemas que involucran adiciones y sustracciones de decimales hasta el centésimo.",
+    "Resuelven problemas que involucran adiciones y sustracciones de fracciones hasta el centésimo.",
+    "Evalúan las soluciones de los problemas en función del contexto.",
+    "Distinguen entre problemas rutinarios y no rutinarios que involucran fracciones o decimales y dan ejemplos de cada uno de ellos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 120
+  },
+  {
+   "id": "5-OA14",
+   "curso": 5,
+   "oa": 14,
+   "eje": "Patrones y álgebra",
+   "familia": "algebra",
+   "unidad": 1,
+   "texto": "Descubrir alguna regla que explique una sucesión dada y que permita hacer predicciones.",
+   "indicadores": [
+    "Extienden un patrón numérico con y sin materiales concretos, y explican cómo cada elemento difiere de los anteriores.",
+    "Muestran que una sucesión dada puede tener más de un patrón que la genere. Por ejemplo: la sucesión 2, 4, 6, 8, ... puede tener como patrón los números pares consecutivos, o podría ser continuada como 2, 4, 6, 8, 1, 3, 5, 7,... y en este caso podría tener un patrón de cuatro números pares consecutivos y cuatro números impares consecutivos.",
+    "Dan ejemplos de distintos patrones para una sucesión dada y explican la regla de cada uno de ellos.",
+    "Dan una regla para un patrón en una sucesión y completan los elementos que siguen en ella, usando esa regla.",
+    "Describen, oralmente o de manera escrita, un patrón dado, usando lenguaje matemático, como uno más, uno menos, cinco más.",
+    "Describen relaciones en una tabla o un gráfico de manera verbal."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 59
+  },
+  {
+   "id": "5-OA15",
+   "curso": 5,
+   "oa": 15,
+   "eje": "Patrones y álgebra",
+   "familia": "algebra",
+   "unidad": 1,
+   "texto": "Resolver problemas, usando ecuaciones e inecuaciones de un paso, que involucren adiciones y sustracciones, en forma pictórica y simbólica.",
+   "indicadores": [
+    "Expresan un problema mediante una ecuación donde la incógnita está representada por una letra.",
+    "Crean un problema para una ecuación dada.",
+    "Obtienen ecuaciones de situaciones imaginadas sin resolver la ecuación.",
+    "Resuelven una ecuación simple de primer grado con una incógnita que involucre adiciones y sustracciones.",
+    "Evalúan la solución obtenida de un problema en términos del enunciado del problema.",
+    "Explican estrategias para resolver problemas, utilizando ecuaciones."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 60
+  },
+  {
+   "id": "5-OA16",
+   "curso": 5,
+   "oa": 16,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 2,
+   "texto": "Identificar y dibujar puntos en el primer cuadrante del plano cartesiano, dadas sus coordenadas en números naturales.",
+   "indicadores": [
+    "Identifican coordenadas de puntos del primer cuadrante del plano cartesiano.",
+    "Identifican los puntos extremos de trazos dibujados en el primer cuadrante del plano cartesiano.",
+    "Identifican coordenadas de vértices de triángulos y cuadriláteros dibujados en el primer cuadrante del plano cartesiano.",
+    "Dibujan triángulos y cuadriláteros en el primer cuadrante del plano cartesiano, conociendo las coordenadas de sus vértices."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 92
+  },
+  {
+   "id": "5-OA17",
+   "curso": 5,
+   "oa": 17,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 2,
+   "texto": "Describir y dar ejemplos de aristas y caras de figuras 3D y lados de figuras 2D:\n• que son paralelos\n• que se intersectan\n• que son perpendiculares",
+   "indicadores": [
+    "Identifican aristas y caras paralelas, perpendiculares e intersecciones entre ellas en figuras 3D del entorno.",
+    "Identifican aristas paralelas, perpendiculares e intersecciones entre ellas en figuras 2 del entorno.",
+    "Muestran líneas paralelas, perpendiculares, además de intersecciones entre ellas, en figuras 2D del entorno.",
+    "Identifican aristas y caras que son paralelas, perpendiculares e intersecciones entre ellas, en figuras 2D y 3D en medios impresos y electrónicos.",
+    "Dibujan figuras 2D o figuras 3D que tienen aristas y caras que son paralelas o perpendiculares.",
+    "Describen las caras y aristas de figuras 3D, usando términos como paralelas, perpendiculares, intersecciones.",
+    "Describen lados de figuras 2D, usando términos como paralelas, perpendiculares, intersecciones."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 92
+  },
+  {
+   "id": "5-OA18",
+   "curso": 5,
+   "oa": 18,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 2,
+   "texto": "Demostrar que comprenden el concepto de congruencia, usando la traslación, la reflexión y la rotación en cuadrículas y mediante software geométrico.",
+   "indicadores": [
+    "Demuestran, por medio de ejemplos, que una figura trasladada, rotada o reflejada no experimenta transformaciones en sus ángulos.",
+    "Demuestran, por medio de ejemplos, que una figura trasladada, rotada o reflejada no experimenta transformaciones en las medidas de sus lados.",
+    "Explican el concepto de congruencia por medio de ejemplos.",
+    "Identifican en el entorno figuras 2D que no son congruentes.",
+    "Dibujan figuras congruentes y justifican la congruencia en su dibujo."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 93
+  },
+  {
+   "id": "5-OA19",
+   "curso": 5,
+   "oa": 19,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 2,
+   "texto": "Medir longitudes con unidades estandarizadas (m, cm, mm) en el contexto de la resolución de problemas.",
+   "indicadores": [
+    "Seleccionan objetos del entorno cuya medida se pueda expresar en metros, otros que se puedan expresar en centímetros y otros que se puedan expresar en milímetros.",
+    "Miden las aristas de prismas rectos, de pirámides y la altura de un cono.",
+    "Demuestran, por medio de ejemplos, que en el mundo real no existen figuras planas; por ejemplo, la pizarra de la sala de clases tiene un alto.",
+    "Realizan mediciones para resolver problemas en contextos cotidianos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 93
+  },
+  {
+   "id": "5-OA20",
+   "curso": 5,
+   "oa": 20,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 2,
+   "texto": "Realizar transformaciones entre unidades de medidas de longitud: km a m, m a cm, cm a mm y viceversa, de manera manual y/o usando software educativo.",
+   "indicadores": [
+    "Expresan en una unidad de medida los lados de figuras que tienen distintos tipos de medidas. Por ejemplo: en un rectángulo cuyo largo está expresado en metros y su ancho en centímetros, expresan ambos lados en centímetros.",
+    "Explican la utilidad que tiene la transformación de kilómetros a metros, de metros a centímetros y de centímetros a milímetros.",
+    "Explican cómo se transforman kilómetros a metros, metros a centímetros y centímetros a milímetros.",
+    "Resuelven problemas que involucran transformaciones de kilómetros a metros, metros a centímetros y centímetros a milímetros."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 93
+  },
+  {
+   "id": "5-OA21",
+   "curso": 5,
+   "oa": 21,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 2,
+   "texto": "Diseñar y construir diferentes rectángulos, dados el perímetro, el área o ambos, y sacar conclusiones.",
+   "indicadores": [
+    "Dibujan dos o más rectángulos de igual perímetro.",
+    "Dibujan dos o más rectángulos de igual área.",
+    "Dibujan rectángulos cuya área se conoce. Por ejemplo, dibujan dos rectángulos que tengan área 36 cm².",
+    "Comprueban que, entre los rectángulos de igual perímetro, el cuadrado es el que tiene mayor área."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 94
+  },
+  {
+   "id": "5-OA22",
+   "curso": 5,
+   "oa": 22,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 2,
+   "texto": "Calcular áreas de triángulos, de paralelogramos y de trapecios, y estimar áreas de figuras irregulares aplicando las siguientes estrategias:\n• conteo de cuadrículas\n• comparación con el área de un rectángulo\n• completar figuras por traslación",
+   "indicadores": [
+    "Forman figuras en el plano, trasladando figuras. Por ejemplo: trasladan dos triángulos para unirlos a un rectángulo y forman un trapecio.",
+    "Forman figuras del plano a partir de reflexiones. Por ejemplo: reflejan un triángulo equilátero respecto de uno de sus lados para formar un rombo.",
+    "Transforman figuras del plano en otras de igual área, aplicando transformaciones isométricas. Por ejemplo: aplican traslaciones para transformar paralelogramos en rectángulos de igual área.",
+    "Elaboran estrategias para calcular áreas de triángulos rectángulos a partir del área de un rectángulo.",
+    "Elaboran estrategias para calcular áreas de triángulos acutángulos, usando áreas de triángulos rectángulos.",
+    "Calculan áreas de triángulos acutángulos, aplicando estrategias elaboradas.",
+    "Elaboran estrategias para calcular áreas de triángulos obtusángulos a partir de paralelogramos.",
+    "Explican la estrategia usada en la resolución de un problema relativo a cálculos de áreas de rectángulos.",
+    "Evalúan la solución de problemas relativos a áreas en función del contexto del problema.",
+    "Estiman áreas pedidas en un problema y cotejan esta estimación con la solución obtenida del problema."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 94
+  },
+  {
+   "id": "5-OA23",
+   "curso": 5,
+   "oa": 23,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Calcular el promedio de datos e interpretarlo en su contexto.",
+   "indicadores": [
+    "Explican la información que entrega el promedio de un conjunto de datos.",
+    "Determinan el promedio de un conjunto de datos.",
+    "Proporcionan un contexto en el que el promedio de un conjunto de datos es la medida más apropiada para comunicar una situación.",
+    "Comparan resultados de conjuntos de datos, utilizando el promedio de un conjunto de datos.",
+    "Obtienen conclusiones a partir de la información que entrega el promedio de un conjunto de datos en un contexto determinado.",
+    "Resuelven un problema, utilizando promedios de datos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 144
+  },
+  {
+   "id": "5-OA24",
+   "curso": 5,
+   "oa": 24,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Describir la posibilidad de ocurrencia de un evento en base a un experimento aleatorio, empleando los términos seguro – posible - poco posible - imposible.",
+   "indicadores": [
+    "Describen eventos posibles en el resultado de un juego de azar; por ejemplo: al lanzar un dado, indican los resultados posibles incluidos en el evento “que salga un número par”.",
+    "Se refieren a la posibilidad de ocurrencia de un evento, mediante expresiones simples como seguro, posible, poco posible o imposible.",
+    "Dan ejemplos de eventos cuya posibilidad de ocurrencia es segura, posible, poco posible o imposible."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 144
+  },
+  {
+   "id": "5-OA25",
+   "curso": 5,
+   "oa": 25,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Comparar probabilidades de distintos eventos sin calcularlas.",
+   "indicadores": [
+    "Dan ejemplos de eventos cuya probabilidad de ocurrencia es mayor que la de otros eventos, sin calcularla.",
+    "Juegan a lanzar dados o monedas y, frente a eventos relacionados con estos lanzamientos, dicen, sin calcular, cuál es más probable que ocurra.",
+    "Hacen apuestas entre alumnos y dicen, sin calcular, quién tiene más probabilidad de ganar."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 145
+  },
+  {
+   "id": "5-OA26",
+   "curso": 5,
+   "oa": 26,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Leer, interpretar y completar tablas, gráficos de barra simple y gráficos de línea y comunicar sus conclusiones.",
+   "indicadores": [
+    "Leen en tablas de doble entrada datos obtenidos de estudios estadísticos realizados.",
+    "Leen e interpretan información dada en tablas.",
+    "Leen e interpretan información dada en gráficos de línea y responden preguntas relativas a la información que entrega.",
+    "Comparan información extraída de gráficos de línea.",
+    "Completan información dada en tablas.",
+    "Resuelven problemas que impliquen interpretar información presentada en gráficos.",
+    "Responden preguntas a partir de la información extraída de gráficos de barra simple."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 144
+  },
+  {
+   "id": "5-OA27",
+   "curso": 5,
+   "oa": 27,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Utilizar diagramas de tallo y hojas para representar datos provenientes de muestras aleatorias",
+   "indicadores": [
+    "Explican, en el contexto de datos dados, cómo se hace un diagrama de tallo y hojas.",
+    "Obtienen muestras aleatorias y las representan en diagramas de tallo y hojas.",
+    "Completan diagramas de tallo y hojas en que están representados datos correspondientes a muestras aleatorias."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 145
+  },
+  {
+   "id": "6-OA01",
+   "curso": 6,
+   "oa": 1,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden los factores y múltiplos:\n• determinando los múltiplos y factores de números naturales menores de 100\n• identificando números primos y compuestos\n• resolviendo problemas que involucran múltiplos",
+   "indicadores": [
+    "Explican por medio de ejemplos qué es un múltiplo de un número e identifican múltiplos en secuencias numéricas.",
+    "Determinan múltiplos de números.",
+    "Determinan todos los factores de un número dado.",
+    "Explican qué es un número primo y dan ejemplos.",
+    "Identifican los factores de un número dado y explican la estrategia usada. Por ejemplo, diagramas, árboles, división por números primos.",
+    "Explican qué es un número compuesto y dan ejemplos.",
+    "Calculan el mínimo común múltiplo entre números naturales.",
+    "Resuelven problemas que involucran factores y múltiplos."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 54
+  },
+  {
+   "id": "6-OA02",
+   "curso": 6,
+   "oa": 2,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Realizar cálculos que involucren las cuatro operaciones en el contexto de la resolución de problemas, utilizando la calculadora en ámbitos superiores a 10 000.",
+   "indicadores": [
+    "Estiman la solución de un problema que involucra sumas y restas y verifican la estimación, resolviéndolo.",
+    "Estiman la solución de un problema que involucra multiplicaciones y divisiones y verifican la estimación, resolviéndolo.",
+    "Determinan lo razonable de una respuesta para un problema.",
+    "Realizan cálculos con la calculadora en el contexto de la resolución de problemas."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 54
+  },
+  {
+   "id": "6-OA03",
+   "curso": 6,
+   "oa": 3,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden el concepto de razón de manera concreta, pictórica y simbólica, en forma manual y/o usando software educativo.",
+   "indicadores": [
+    "Dan una representación pictórica de una razón.",
+    "Describen la razón de una representación concreta o pictórica de ella.",
+    "Expresan una razón de múltiples formas, como 3:5, o 3 es a 5.",
+    "Identifican y describen razones en contextos reales.",
+    "Explican la razón como parte de un todo. Por ejemplo, para un conjunto de 6 autos y 8 camionetas, explican las razones: 6:8, 6:14, 8:14.",
+    "Identifican razones equivalentes en el contexto de la resolución de problemas.",
+    "Resuelven problemas que involucran razones, usando tablas."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 54
+  },
+  {
+   "id": "6-OA04",
+   "curso": 6,
+   "oa": 4,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden el concepto de porcentaje de manera concreta, pictórica y simbólica, de forma manual y/o usando software educativo.",
+   "indicadores": [
+    "Explican el porcentaje como una parte de 100.",
+    "Explican el porcentaje como una razón de consecuente 100.",
+    "Usan materiales concretos o representaciones pictóricas para ilustrar un porcentaje.",
+    "Expresan un porcentaje como una fracción o un decimal.",
+    "Identifican y describen porcentajes en contextos cotidianos, y lo registran simbólicamente.",
+    "Resuelven problemas que involucran porcentajes."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 55
+  },
+  {
+   "id": "6-OA05",
+   "curso": 6,
+   "oa": 5,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden las fracciones y números mixtos:\n• identificando y determinando equivalencias entre fracciones impropias y números mixtos, usando material concreto y representaciones pictóricas de manera manual y/o con software educativo\n• representando estos números en la recta numérica",
+   "indicadores": [
+    "Demuestran, usando modelos, que una fracción impropia representa un número mayor que 1.",
+    "Expresan fracciones impropias como números mixtos.",
+    "Expresan números mixtos como fracciones impropias.",
+    "Identifican en la recta numérica fracciones impropias y los números mixtos correspondientes.",
+    "Ubican un conjunto de fracciones, que incluyan fracciones impropias y números mixtos, en la recta numérica y explican la estrategia usada para determinar la posición.",
+    "Identifican fracciones equivalentes en la recta numérica.",
+    "Resuelven problemas relativos a la identificación de fracciones y números mixtos en la recta numérica."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 55
+  },
+  {
+   "id": "6-OA06",
+   "curso": 6,
+   "oa": 6,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Resolver adiciones y sustracciones de fracciones propias e impropias y números mixtos con numeradores y denominadores de hasta dos dígitos.",
+   "indicadores": [
+    "Suman y restan fracciones de manera pictórica.",
+    "Suman y restan fracciones mentalmente, amplificando o simplificando.",
+    "Suman y restan fracciones de manera escrita, amplificando o simplificando.",
+    "Explican procedimientos para sumar números mixtos."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 55
+  },
+  {
+   "id": "6-OA07",
+   "curso": 6,
+   "oa": 7,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Demostrar que comprenden la multiplicación y la división de decimales por números naturales de un dígito, múltiplos de 10 y decimales hasta la milésima de manera concreta, pictórica y simbólica.",
+   "indicadores": [
+    "Multiplican un número decimal hasta el décimo por un número natural: - de manera pictórica, transformando a fracción de denominador 10 el decimal - transformando a fracción de denominador 10 el decimal y expresando la multiplicación como suma de fracciones - usando estimaciones para ubicar la coma. Por ejemplo, 2,3 · 7 es aproximadamente16, y como 23 · 7 = 161 entonces 2,3 · 7 = 16,1",
+    "Dividen, por escrito, un número decimal hasta el décimo por un número natural, usando estimaciones para ubicar la coma. Por ejemplo, para dividir 3,5:5, estiman que el resultado está entre 0 y 1 y como 35:5=7, entonces 3,5:7=0,7.",
+    "Explican estrategias para multiplicar y dividir un número decimal hasta el milésimo por un número natural."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 56
+  },
+  {
+   "id": "6-OA08",
+   "curso": 6,
+   "oa": 8,
+   "eje": "Números y operaciones",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Resolver problemas rutinarios y no rutinarios que involucren adiciones y sustracciones de fracciones propias, impropias, números mixtos o decimales hasta la milésima.",
+   "indicadores": [
+    "Identifican qué operaciones son necesarias para resolver un problema y lo resuelven.",
+    "Interpretan números representados como fracciones o decimales en el contexto de problemas.",
+    "Suman y restan las fracciones o los decimales involucrados en el problema.",
+    "Verifican si el número decimal o la fracción obtenida como resultado es pertinente con el enunciado del problema."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 56
+  },
+  {
+   "id": "6-OA09",
+   "curso": 6,
+   "oa": 9,
+   "eje": "Patrones y álgebra",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Demostrar que comprenden la relación entre los valores de una tabla y aplicarla en la resolución de problemas sencillos:\n• identificando patrones entre los valores de la tabla\n• formulando una regla con lenguaje matemático",
+   "indicadores": [
+    "Establecen relaciones que se dan entre los valores dados en una tabla, usando lenguaje matemático.",
+    "Crean representaciones pictóricas de las relaciones que se dan en una tabla de valores.",
+    "Usando la relación entre los valores de una tabla, predicen los valores de un término desconocido y verifican la predicción.",
+    "Formulan una regla que se da entre los valores de dos columnas de números en una tabla de valores.",
+    "Identifican elementos desconocidos en una tabla de valores.",
+    "Describen patrones en una tabla de valores dados.",
+    "Crean una tabla de valores para registrar información y destacar un patrón cuando se resuelve un problema."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 84
+  },
+  {
+   "id": "6-OA10",
+   "curso": 6,
+   "oa": 10,
+   "eje": "Patrones y álgebra",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Representar generalizaciones de relaciones entre números naturales, usando expresiones con letras y ecuaciones.",
+   "indicadores": [
+    "Escriben y explican la fórmula para encontrar el perímetro de un rectángulo.",
+    "Escriben y explican la fórmula para encontrar el área de un rectángulo.",
+    "Usan letras para generalizar la propiedad conmutativa de la adición y la multiplicación.",
+    "Describen la relación entre los valores en una tabla, usando una expresión en que intervienen letras.",
+    "Representan la regla de un patrón, usando una expresión en que intervienen letras."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 84
+  },
+  {
+   "id": "6-OA11",
+   "curso": 6,
+   "oa": 11,
+   "eje": "Patrones y álgebra",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Resolver ecuaciones de primer grado con una incógnita, utilizando estrategias como:\n• usar una balanza\n• usar la descomposición y la correspondencia 1 a 1 entre los términos en cada lado de la ecuación y aplicando procedimientos formales de resolución.",
+   "indicadores": [
+    "Determinan soluciones de ecuaciones que involucran sumas, agregando objetos hasta equilibrar una balanza.",
+    "Expresan números en una forma que involucre adiciones o sustracciones con números. Por ejemplo: expresan 17 en la forma 2 · 8 + 1, o 25 en la forma 3 · 9 - 2.",
+    "Expresan números en una forma que involucre adiciones o sustracciones con números y con incógnitas. Por ejemplo: expresan 19 en la forma 4 · x + 3.",
+    "Resuelven ecuaciones, descomponiendo de acuerdo a una forma dada y haciendo una correspondencia 1 a 1. Por ejemplo: resuelven la ecuación 5 · x + 4 = 39, expresando 39 en la forma 5 · x + 4, y mediante correspondencia 1 a 1 determinan el valor de x.",
+    "Aplican procedimientos formales, como sumar o restar números a ambos lados de una ecuación, para resolver ecuaciones."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 85
+  },
+  {
+   "id": "6-OA12",
+   "curso": 6,
+   "oa": 12,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Construir y comparar triángulos de acuerdo a la medida de sus lados y /o sus ángulos con instrumentos geométricos o software geométrico.",
+   "indicadores": [
+    "Comparan la longitud de sus lados de acuerdo a la medida de sus ángulos interiores opuestos.",
+    "Construyen triángulos en que se conoce la longitud de sus lados, usando instrumentos geométricos o procesadores geométricos.",
+    "Construyen triángulos en que se conoce la longitud de uno de sus lados y la medida de sus ángulos interiores, usando instrumentos geométricos o procesadores geométricos.",
+    "Clasifican triángulos y explican el criterio de clasificación.",
+    "Comparan triángulos, usando la clasificación dada."
+   ],
+   "pagina_oa": 44,
+   "pagina_indicadores": 104
+  },
+  {
+   "id": "6-OA13",
+   "curso": 6,
+   "oa": 13,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Demostrar que comprenden el concepto de área de una superficie en cubos y paralelepípedos, calculando el área de sus redes (plantillas) asociadas.",
+   "indicadores": [
+    "Ilustran y explican el concepto de área de una superficie en figuras 3D.",
+    "Demuestran que el área de redes asociadas a cubos y paralelepípedos corresponde al área de la superficie de estas figuras 3D.",
+    "Dan procedimientos para calcular áreas de superficies de cubos y paralelepípedos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 105
+  },
+  {
+   "id": "6-OA14",
+   "curso": 6,
+   "oa": 14,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Realizar teselados de figuras 2D usando traslaciones, reflexiones y rotaciones.",
+   "indicadores": [
+    "Explican el concepto de teselado por medio de ejemplos.",
+    "Reconocen teselados regulares en contextos diversos. Por ejemplo, reconocen teselados construidos con cuadrados en patios del colegio, en el piso del baño o la cocina de sus casas.",
+    "Reconocen teselados semirregulares en contextos diversos. Por ejemplo: reconocen teselados construidas con cuadrados y triángulos equiláteros en obras de arte.",
+    "Realizan teselados regulares, aplicando traslaciones.",
+    "Realizan teselados semirregulares, aplicando reflexiones. Por ejemplo: cubren una región del plano con 2 cuadrados y 3 triángulos equiláteros y reproducen ese teselado, aplicando reflexiones."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 105
+  },
+  {
+   "id": "6-OA15",
+   "curso": 6,
+   "oa": 15,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Construir ángulos agudos, obtusos, rectos, extendidos y completos con instrumentos geométricos o software geométrico.",
+   "indicadores": [
+    "Dibujan un círculo y registran ángulos agudos, rectos y obtusos en él, utilizando un transportador.",
+    "Construyen un ángulo recto y lo toman como referencia para determinar ángulos agudos y obtusos.",
+    "Construyen ángulos agudos, rectos u obtusos que sumen 180° con un transportador o con procesadores geométricos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 104
+  },
+  {
+   "id": "6-OA16",
+   "curso": 6,
+   "oa": 16,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Identificar los ángulos que se forman entre dos rectas que se cortan (pares de ángulos opuestos por el vértice y pares de ángulos complementarios).",
+   "indicadores": [
+    "Identifican los ángulos opuestos por el vértice que se forman entre dos rectas que se cortan.",
+    "Demuestran, usando rotaciones, que los ángulos opuestos por el vértice tienen igual medida.",
+    "Verifican, usando transportador, que los ángulos opuestos por el vértice tienen igual medida.",
+    "Identifican ángulos en rectas que se cortan en figuras del entorno."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 106
+  },
+  {
+   "id": "6-OA17",
+   "curso": 6,
+   "oa": 17,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Demostrar de manera concreta, pictórica y simbólica que la suma de los ángulos interiores de un triángulo es 180° y de un cuadrilátero es 360°.",
+   "indicadores": [
+    "Trazan rectas paralelas a los lados de triángulos y que pasan por el vértice opuesto.",
+    "Usan traslaciones para formar 180° con los ángulos interiores de triángulos.",
+    "Explican por qué la suma de los ángulos interiores de un triángulo es 180°.",
+    "Usan resultados acerca de la suma de ángulos interiores en triángulos para demostrar que la suma de ángulos interiores en un cuadrilátero es 360°. Por ejemplo: trazan una diagonal en un cuadrilátero y aplican resultados de la suma de los ángulos interiores en triángulos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 106
+  },
+  {
+   "id": "6-OA18",
+   "curso": 6,
+   "oa": 18,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 3,
+   "texto": "Calcular la superficie de cubos y paralelepípedos expresando el resultado en cm² y m².",
+   "indicadores": [
+    "Calculan áreas de redes asociadas a cubos y paralelepípedos.",
+    "Comparan las áreas de las caras de paralelepípedos y las áreas de las caras de cubos.",
+    "Determinan áreas de las superficies de cubos a partir de la medida de sus aristas.",
+    "Resuelven problemas relativos a áreas de superficies de cubos y paralelepípedos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 105
+  },
+  {
+   "id": "6-OA19",
+   "curso": 6,
+   "oa": 19,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 3,
+   "texto": "Calcular el volumen de cubos y paralelepípedos, expresando el resultado en cm³, m³ y mm³.",
+   "indicadores": [
+    "Explican, por medio de ejemplos, el concepto de volumen.",
+    "Descubren una fórmula para calcular el volumen de cubos y paralelepípedos.",
+    "Determinan volúmenes de cubos y paralelepípedos, conociendo información relativa a sus aristas.",
+    "Resuelven problemas relativos a volúmenes de cubos y paralelepípedos conociendo información relativa a áreas de superficies de estas figuras 3D."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 107
+  },
+  {
+   "id": "6-OA20",
+   "curso": 6,
+   "oa": 20,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 3,
+   "texto": "Estimar y medir ángulos usando el transportador, expresando las mediciones en grados.",
+   "indicadores": [
+    "Explican la manera en que se miden ángulos con un transportador.",
+    "Explican qué es un grado sexagesimal por medio de ejemplos, usando el transportador.",
+    "Describen el procedimiento usado para estimar ángulos con un transportador."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 104
+  },
+  {
+   "id": "6-OA21",
+   "curso": 6,
+   "oa": 21,
+   "eje": "Medición",
+   "familia": "medicion",
+   "unidad": 3,
+   "texto": "Calcular ángulos en rectas paralelas cortadas por una transversal y en triángulos.",
+   "indicadores": [
+    "Identifican ángulos de igual medida que se forman en rectas paralelas cortadas por una transversal y demuestran esta igualdad, usando traslaciones.",
+    "Identifican ángulos suplementarios en un sistema de rectas paralelas cortadas por una transversal.",
+    "Identifican rectas paralelas en polígonos y calculan ángulos interiores de estos polígonos.",
+    "Resuelven problemas relativos a cálculos de ángulos en paralelogramos."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 106
+  },
+  {
+   "id": "6-OA22",
+   "curso": 6,
+   "oa": 22,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Comparar distribuciones de dos grupos, provenientes de muestras aleatorias, usando diagramas de puntos y de tallo y hojas.",
+   "indicadores": [
+    "Usan diagramas de puntos para responder preguntas.",
+    "Construyen diagramas de puntos para obtener distribuciones de valores de resultados.",
+    "Construyen diagramas de puntos para comparar distribuciones.",
+    "Construyen diagramas de tallo y hojas para obtener distribuciones de valores de resultados.",
+    "Construyen diagramas de tallo y hojas para comparar distribuciones."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 134
+  },
+  {
+   "id": "6-OA23",
+   "curso": 6,
+   "oa": 23,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Conjeturar acerca de la tendencia de resultados obtenidos en repeticiones de un mismo experimento con dados, monedas u otros, de manera manual y/o usando software educativo.",
+   "indicadores": [
+    "Describen un diagrama de árbol por medio de ejemplos.",
+    "Enumeran resultados posibles de lanzamientos de monedas o dados con ayuda de un diagrama de árbol. Por ejemplo, al lanzar tres veces una moneda, o una vez dos dados.",
+    "Realizan de manera repetitiva experimentos con monedas para conjeturar acerca de las tendencias de los resultados.",
+    "Conjeturan acerca de porcentajes de ocurrencia de eventos relativos a lanzamientos de monedas o dados."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 134
+  },
+  {
+   "id": "6-OA24",
+   "curso": 6,
+   "oa": 24,
+   "eje": "Datos y probabilidades",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Leer e interpretar gráficos de barra doble y circulares y comunicar sus conclusiones.",
+   "indicadores": [
+    "Muestran que cada parte de un gráfico circular es un porcentaje de un todo.",
+    "Explican por medio de ejemplos que los gráficos de barras dobles muestran dos tipos de información. Por ejemplo, las temperaturas altas y bajas en distintas ciudades que se produjeron en un día.",
+    "Interpretan información presentada en gráficos de barras dobles.",
+    "Interpretan información presentada en gráficos circulares en términos de porcentaje."
+   ],
+   "pagina_oa": 45,
+   "pagina_indicadores": 134
+  },
+  {
+   "id": "7-OA01",
+   "curso": 7,
+   "oa": 1,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Mostrar que comprenden la adición y la sustracción de números enteros:\n• Representando los números enteros en la recta numérica.\n• Representándolas de manera concreta, pictórica y simbólica.\n• Dándole significado a los símbolos + y – según el contexto (por ejemplo: un movimiento en una dirección seguido de un movimiento equivalente en la posición opuesta no representa ningún cambio de posición).\n• Resolviendo problemas en contextos cotidianos.",
+   "indicadores": [
+    "Relacionan cantidades de la vida diaria con números enteros; por ejemplo: en el ámbito de temperaturas, cuentas corrientes, niveles de profundidad en el mar o en minas subterráneas, cargas eléctricas, líneas de tiempo, superávit y déficit, balances financieros, etc.",
+    "Posicionan y representan números enteros positivos y enteros negativos en escalas, como la recta numérica y en diagramas, como en termómetros.",
+    "Explican la adición y la sustracción de números enteros con procesos reales de la vida diaria; por ejemplo: aumento y baja de temperaturas, depósito y retiro de dinero en cuentas, etc.",
+    "Representan la adición de números enteros de manera concreta (rebajar una deuda, reducir un déficit, disminuir la profundidad, etc.), pictórica (recta numérica) y simbólica.",
+    "Distinguen entre el signo de números enteros y el símbolo de la adición o la sustracción.",
+    "Resuelven problemas en contextos cotidianos, de manera mental y de manera algebraica."
+   ],
+   "pagina_oa": 52,
+   "pagina_indicadores": 66
+  },
+  {
+   "id": "7-OA02",
+   "curso": 7,
+   "oa": 2,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Explicar la multiplicación y la división de fracciones positivas:\n• Utilizando representaciones concretas, pictóricas y simbólicas.\n• Relacionándolas con la multiplicación y la división de números decimales.",
+   "indicadores": [
+    "Explican la regla de la multiplicación de fracciones, utilizando representaciones pictóricas.",
+    "Aplican la regla de la multiplicación de fracciones en ejercicios rutinarios.",
+    "Representan la división de una fracción por otra fracción con material concreto o en la recta numérica.",
+    "Aplican las reglas de la división de fracciones en ejercicios rutinarios.",
+    "Establecen la relación entre la multiplicación de un número decimal (fracción) por un número natural.",
+    "Descubren la “regla” de división entre números decimales (amplificar el divisor para tener un número natural).",
+    "Representan concretamente la división por un número decimal; por ejemplo: determinar cuántos vasos de 0,25 l se necesita para repartir el contenido de una botella de 0,75 l."
+   ],
+   "pagina_oa": 52,
+   "pagina_indicadores": 66
+  },
+  {
+   "id": "7-OA03",
+   "curso": 7,
+   "oa": 3,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Resolver problemas que involucren la multiplicación y la división de fracciones y de decimales positivos de manera concreta, pictórica y simbólica (de forma manual y/o con software educativo).",
+   "indicadores": [
+    "Descubren el efecto que tienen los factores 10, 100 y 1 000 en la multiplicación y la división de números decimales.",
+    "Utilizan diferentes metáforas (como repartición, cubrimiento) para describir la división entre fracciones.",
+    "Resuelven problemas que involucran la división de números decimales o la multiplicación de fracciones, de manera concreta, pictórica y simbólica.",
+    "Crean problemas de la vida cotidiana que se modelan y se resuelven con operaciones matemáticas en el ámbito de números enteros y fracciones.",
+    "Identifican procedimientos de la vida diaria con operaciones matemáticas; por ejemplo: agregar y reducir con sumar y restar, repartir con dividir, etc.",
+    "Crean problemas a partir de datos."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 67
+  },
+  {
+   "id": "7-OA04",
+   "curso": 7,
+   "oa": 4,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Mostrar que comprenden el concepto de porcentaje:\n• Representándolo de manera pictórica.\n• Calculando de varias maneras.\n• Aplicándolo a situaciones sencillas.",
+   "indicadores": [
+    "Representan el porcentaje de manera concreta, pictórica y simbólica.",
+    "Relacionan porcentajes conocidos con sus respectivas divisiones; por ejemplo: calcular el 25% de un valor es lo mismo que dividirlo por 4; el 20% de un valor es lo mismo que dividirlo por 5, etc.",
+    "Calculan mentalmente el porcentaje de un valor, aplicando la estrategia de la división o de la multiplicación.",
+    "Resuelven problemas que involucran porcentajes en situaciones de la vida real (IVA, ofertas, préstamos, etc.)."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 67
+  },
+  {
+   "id": "7-OA05",
+   "curso": 7,
+   "oa": 5,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Utilizar potencias de base 10 con exponente natural:\n• Usando los términos potencia, base, exponente, elevado.\n• Definiendo y usando el exponente 0 en el sistema decimal.\n• Expresando números naturales en notación científica (sistema decimal).\n• Resolviendo problemas, usando la notación científica.",
+   "indicadores": [
+    "Representan potencias de base 10 de manera concreta, pictórica y simbólica.",
+    "Reconocen potencias como productos de factores iguales, identificando la base y el exponente.",
+    "Transforman potencias de base 10 en números naturales y viceversa.",
+    "Descomponen números en potencias de base 10.",
+    "Identifican los valores posicionales del sistema decimal como potencias y completan tablas posicionales.",
+    "Describen la relación entre los números escritos en sistema métrico decimal y su notación científica.",
+    "Resuelven problemas que involucra notación científica."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 67
+  },
+  {
+   "id": "7-OA06",
+   "curso": 7,
+   "oa": 6,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Utilizar el lenguaje algebraico para generalizar relaciones entre números, para establecer y formular reglas y propiedades y construir ecuaciones.",
+   "indicadores": [
+    "Representan patrones de manera pictórica y simbólica.",
+    "Relacionan expresiones algebraicas con patrones dados.",
+    "Expresan patrones geométricos con términos algebraicos; por ejemplo: “tres unidades al norte (n) y dos unidades al este (e)” con 3n + 2e, relacionando con puntos y gráficas en el plano cartesiano.",
+    "Relacionan expresiones del lenguaje natural con términos algebraicos; por ejemplo: “el doble de...” o “la mitad de...” con 2x o x 2 , etc.",
+    "Representan expresiones algebraicas sencillas de manera concreta (metáfora de máquinas), pictórica (medidas de figuras) y simbólica.",
+    "Resuelven problemas de la vida cotidiana que pueden ser resueltos con ecuaciones."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 102
+  },
+  {
+   "id": "7-OA07",
+   "curso": 7,
+   "oa": 7,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Reducir expresiones algebraicas, reuniendo términos semejantes para obtener expresiones de la forma ax + by + cz ( a,b,c P Z)",
+   "indicadores": [
+    "Representan la adición y la sustracción de variables por la unión y la separación de símbolos pictóricos.",
+    "Representan la conmutatividad y la asociatividad de la adición en forma concreta o pictórica.",
+    "Reducen expresiones algebraicas en perímetros de figuras geométricas.",
+    "Aplican la conmutatividad y la asociatividad de la adición para reducir expresiones algebraicas."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 102
+  },
+  {
+   "id": "7-OA08",
+   "curso": 7,
+   "oa": 8,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Mostrar que comprenden las proporciones directas e inversas:\n• Realizando tablas de valores para relaciones proporcionales.\n• Graficando los valores de la tabla.\n• Explicando las características de la gráfica.\n• Resolviendo problemas de la vida diaria y de otras asignaturas.",
+   "indicadores": [
+    "Reconocen cambios en la vida cotidiana que se desarrollan en forma directamente proporcional.",
+    "Completan y elaboran tablas de valores que pertenecen a proporcionalidades directas.",
+    "Confeccionan gráficos que pertenecen a proporcionalidades directas.",
+    "Reconocen cambios en la vida cotidiana que se desarrollan en forma inversamente proporcional.",
+    "Explican la diferencia entre proporcionalidad directa e inversa.",
+    "Reconocen la proporcionalidad directa e inversa en tablas de valores, gráficos y situaciones reales.",
+    "Resuelven problemas mediante la proporcionalidad correspondiente."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 102
+  },
+  {
+   "id": "7-OA09",
+   "curso": 7,
+   "oa": 9,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Modelar y resolver problemas diversos de la vida diaria y de otras asignaturas, que involucran ecuaciones e inecuaciones lineales de la forma:\n• ax = b; x/a = b (a, b y c P N; a ≠ 0)\n• ax < b; ax > b x/a < b; x/a > b (a, b y c P N; a ≠ 0)",
+   "indicadores": [
+    "Representan transformaciones equivalentes mediante modelos concretos de balanzas: agregar o sacar objetos.",
+    "Resuelven ecuaciones e inecuaciones en ejercicios rutinarios, aplicando transformaciones equivalentes.",
+    "Modelan situaciones de la vida diaria con ecuaciones de la forma ax = b o x/a = b, a ≠ 0.",
+    "Modelan situaciones de la vida diaria con inecuaciones de la forma ax < b; ax > b; x/a < b; x/a > b, a ≠ b, a≠0.",
+    "Representan la solución de las ecuaciones o inecuaciones en la recta numérica."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 103
+  },
+  {
+   "id": "7-OA10",
+   "curso": 7,
+   "oa": 10,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Descubrir relaciones que involucran ángulos exteriores o interiores de diferentes polígonos.",
+   "indicadores": [
+    "Reconocen polígonos en las caras y en las secciones de poliedros y de prismas, en cruces de varillas, sombras, etc.",
+    "Verbalizan reglas para obtener polígonos regulares.",
+    "Estiman la suma de los ángulos interiores en polígonos y verifican los resultados, midiéndolos.",
+    "Muestran geométricamente, mediante la descomposición en triángulos, el patrón de la suma de los ángulos interiores en polígonos.",
+    "Determinan la medida del ángulo del centro de un polígono regular para encontrar la medida del ángulo interior mediante la construcción de un triángulo.",
+    "Aplican el concepto de ángulo interior de polígonos a situaciones concretas o pictóricas.",
+    "Resuelven problemas geométricos, aplicando el patrón de la suma de ángulos interiores y exteriores."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 132
+  },
+  {
+   "id": "7-OA11",
+   "curso": 7,
+   "oa": 11,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Mostrar que comprenden el círculo:\n• Describiendo las relaciones entre el radio, el diámetro y el perímetro del círculo.\n• Estimando de manera intuitiva el perímetro y el área de un círculo.\n• Aplicando las aproximaciones del perímetro y del área en la resolución de problemas.\n• Geométricos de otras asignaturas y de la vida diaria.\n• Identificándolo como lugar geométrico.",
+   "indicadores": [
+    "Identifican la línea del ecuador, paralelos y meridianos en modelos esféricos.",
+    "Miden el diámetro y el perímetro de objetos redondos, como vasos con forma cilíndrica, latas, corchos, etc.",
+    "Calculan el cociente entre el perímetro y el diámetro de una circunferencia y comparan el resultado con π.",
+    "Aplican la fórmula P = d • π en ejercicios rutinarios y no rutinarios, para resolver problemas que involucran perímetros de círculos, como ecuador, paralelos y meridianos.",
+    "Estiman el área del círculo entre 2r² y 4r², descubriendo que también resulta el mismo valor aproximado de a ≈ r² • 3.",
+    "Aplican la fórmula A = r² • π (con π ≈ 3,14) en ejercicios rutinarios y en la solución de problemas que involucran áreas de círculos.",
+    "Resuelven problema de la vida diaria que implican el cálculo de área de un círculo; por ejemplo: los cultivos en círculos para el ahorro de agua."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 132
+  },
+  {
+   "id": "7-OA12",
+   "curso": 7,
+   "oa": 12,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Construir objetos geométricos de manera manual y/o con software educativo:\n• Líneas, como las perpendiculares, las paralelas, las bisectrices y alturas en triángulos y cuadriláteros.\n• Puntos, como el punto medio de un segmento, el centro de gravedad, el centro del círculo inscrito y del circunscrito de un triángulo.\n• Triángulos y cuadriláteros congruentes.",
+   "indicadores": [
+    "Aplican la propiedad del círculo como lugar geométrico para resolver problemas concretos; por ejemplo: la cobertura de una radioemisora, etc.",
+    "Construyen la recta perpendicular a un punto en una recta y reconocen que la recta perpendicular a un punto fuera de ella, tiene la distancia mínima entre el punto y la recta.",
+    "Experimentan, concretamente o en forma pictórica, que doblando dos veces en dirección perpendicular, se continúa paralelamente a la dirección original, y aplican esto para construir paralelas de una recta.",
+    "Construyen la altura en un triángulo isósceles, observando que lo divide en dos triángulos simétricos, y aplican este procedimiento para construir bisectrices.",
+    "Aplican la construcción para resolver problemas de la vida diaria, mediante líneas perpendiculares, paralelas, bisectriz, triángulos y cuadriláteros."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 133
+  },
+  {
+   "id": "7-OA13",
+   "curso": 7,
+   "oa": 13,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Desarrollar y aplicar la fórmula del área de triángulos, paralelogramos y trapecios.",
+   "indicadores": [
+    "Dibujan cuadriláteros a partir de un triángulo dado.",
+    "Reconocen que el área de un triángulo se obtiene por dividir un cuadrilátero por una de sus diagonales.",
+    "Transforman paralelogramos en rectángulos de la misma altura por medio de recortes o dibujos, reconociendo que se mantiene la medida del área.",
+    "Formulan verbal y simbólicamente la regla para calcular el área de paralelogramos.",
+    "Descomponen concreta o pictóricamente un paralelogramo en dos triángulos con el mismo contenido, verificando que el área de un triángulo se calcula como medio paralelogramo con la misma base y altura.",
+    "Recortan o dibujan dos trapecios iguales y confeccionan o dibujan un paralelogramo con la misma altura y el doble del área, obteniendo la fórmula del área de un trapecio.",
+    "Resuelven problemas geométricos y de la vida cotidiana, cuya resolución requiere calcular áreas de triángulos, paralelogramos y trapecios."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 133
+  },
+  {
+   "id": "7-OA14",
+   "curso": 7,
+   "oa": 14,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Identificar puntos en el plano cartesiano, usando pares ordenados y vectores de forma concreta (juegos) y pictórica.",
+   "indicadores": [
+    "Construyen segmentos y figuras en los cuatro cuadrantes del plano cartesiano, usando coordenadas enteras.",
+    "Dibujan figuras 2D a partir de los pares de coordenadas dadas, y leen y comunican las coordenadas de figuras 2D dadas en el sistema de coordenadas.",
+    "Conjeturan la forma y la ubicación de figuras 2D (rectángulo, cuadrado, paralelogramo y trapecio) a partir de los cuatro pares de coordenadas dadas, y las verifican pictóricamente.",
+    "Dibujan figuras 2D y descubren que las formas se mantienen si se traslada el sistema, aunque las coordenadas se cambian."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 134
+  },
+  {
+   "id": "7-OA15",
+   "curso": 7,
+   "oa": 15,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Estimar el porcentaje de algunas características de una población desconocida por medio del muestreo.",
+   "indicadores": [
+    "Infieren sobre la composición de una población pequeña (botellita opaca con 5 bolitas de dos colores, por ejemplo) mediante un muestreo aleatorio reiterado (de una bolita por vez, a través de una ventanita, por ejemplo).",
+    "Plantean temas que interesen a los alumnos para realizar encuestas entre los estudiantes del 7° nivel del colegio; infieren porcentajes representativos de la muestra y luego comparan con la realidad.",
+    "Identifican las muestras aleatorias y no aleatorias a base de ejemplos dados.",
+    "Elaboran modelos para el muestreo aleatorio en la población del 7° nivel del colegio.",
+    "Analizan las muestras obtenidas para ver coincidencias o diferencias.",
+    "Conjeturan acerca de los resultados posibles de experimentos aleatorios y comparan la conjetura con la realidad."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 166
+  },
+  {
+   "id": "7-OA16",
+   "curso": 7,
+   "oa": 16,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Representar datos obtenidos en una muestra mediante tablas de frecuencias absolutas y relativas, utilizando gráficos apropiados, de manera manual y/o con software educativo.",
+   "indicadores": [
+    "Confeccionan tablas de frecuencias absolutas y relativas de los datos obtenidos en las muestras.",
+    "Elaboran el gráfico más conveniente para representar los datos; por ejemplo: el gráfico de tallo y hojas si se representan muestras opuestas, como alumnos y alumnas, fumadores y no fumadores, etc.",
+    "Sacan datos de los gráficos y los registran en tablas, diferenciando entre la frecuencia relativa y la absoluta.",
+    "Cambian de un gráfico a otro; por ejemplo: de un gráfico de barras a un gráfico de líneas, etc.",
+    "Verbalizan y comunican información presentada en gráficos.",
+    "Plantean, realizan y documentan encuestas, elaborando escalas categóricas de varios temas de interés."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 166
+  },
+  {
+   "id": "7-OA17",
+   "curso": 7,
+   "oa": 17,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Mostrar que comprenden las medidas de tendencia central y el rango:\n• Determinando las medidas de tendencia central para realizar inferencias sobre la población.\n• Determinando la medida de tendencia central adecuada para responder un problema planteado.\n• Utilizándolos para comparar dos poblaciones.\n• Determinando el efecto de un dato que es muy diferente a los otros.",
+   "indicadores": [
+    "Descubren que distribuciones muy dispersas y distribuciones homogéneas pueden tener la misma mediana.",
+    "Reconocen la importancia del valor mínimo, del valor máximo y del recorrido para describir oportunamente una distribución de datos cuantitativos.",
+    "Muestran que la mediana no se altera si hay variaciones grandes en los valores extremos.",
+    "Analizan situaciones y determinan cuál es la medida de tendencia central para efectuar las comparaciones e inferencias sobre la o las poblaciones.",
+    "Describen la inferencia que se puede obtener de un grupo de datos que es muy diferente a otro en una muestra.",
+    "Visualizan la medida de tendencia central y el rango en los gráficos correspondientes."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 167
+  },
+  {
+   "id": "7-OA18",
+   "curso": 7,
+   "oa": 18,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Explicar las probabilidades de eventos obtenidos por medio de experimentos de manera manual y/o con software educativo:\n• Estimándolas de manera intuitiva.\n• Utilizando frecuencias relativas.\n• Relacionándolas con razones, fracciones o porcentaje.",
+   "indicadores": [
+    "Mediante experimentos, estiman la probabilidad de un evento, registrando las frecuencias relativas.",
+    "Establecen la probabilidad de un evento mediante razones, fracciones o porcentajes, sea haciendo un experimento o por medio de un problema.",
+    "Antes del experimento, estiman la probabilidad de ocurrencia y verifican su estimación, usando de frecuencias relativas.",
+    "Elaboran, con material concreto (como dados y monedas), experimentos aleatorios con resultados equiprobables y no equiprobables.",
+    "Realizan los experimentos aleatorios con numerosas repeticiones, determinan las frecuencias absolutas relativas y representan los resultados mediante gráficos.",
+    "Analizan y comunican si se cumple aproximadamente la equiprobabilidad."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 167
+  },
+  {
+   "id": "7-OA19",
+   "curso": 7,
+   "oa": 19,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Comparar las frecuencias relativas de un evento obtenidas al repetir un experimento de forma manual y/o con software educativo, con la probabilidad obtenida de manera teórica, usando diagramas de árbol, tablas o gráficos.",
+   "indicadores": [
+    "Determinan la probabilidad de manera teórica y luego comparan con la probabilidad de realizar el experimento.",
+    "Determinan la probabilidad de un experimento, usando gráficos, diagramas de árbol o tablas.",
+    "Comparan la probabilidad de un evento según un muestreo, su frecuencia relativa y un gráfico adecuado.",
+    "Determinan la probabilidad de un problema mediante diagramas de árbol.",
+    "Calculan la probabilidad de un evento de manera teórica."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 167
+  },
+  {
+   "id": "8-OA01",
+   "curso": 8,
+   "oa": 1,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Mostrar que comprenden la multiplicación y la división de números enteros:\n• Representándolos de manera concreta, pictórica y simbólica.\n• Aplicando procedimientos usados en la multiplicación y la división de números naturales.\n• Aplicando la regla de los signos de la operación.\n• Resolviendo problemas rutinarios y no rutinarios.",
+   "indicadores": [
+    "Representan la multiplicación por -1 de manera concreta; por ejemplo: con situaciones o procesos inversos (estar en contra de, etc.).",
+    "Desarrollan la regla de los signos en ejemplos concretos o en la recta numérica: + • + = +; + • - = -; - • + = -; - • - = +.",
+    "Representan la multiplicación de números enteros positivos y negativos de forma pictórica (recta numérica) o simbólica.",
+    "Aplican la regla de los signos de las multiplicaciones y de las divisiones en ejercicios rutinarios.",
+    "Representan, de forma concreta o pictórica, la división de un número negativo por un número natural.",
+    "Multiplican números enteros positivos y/o negativos, utilizando la multiplicación de números naturales y la regla de los signos.",
+    "Resuelven problemas cotidianos que requieren la multiplicación o división de números enteros."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 68
+  },
+  {
+   "id": "8-OA02",
+   "curso": 8,
+   "oa": 2,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Utilizar las operaciones de multiplicación y división con los números racionales en el contexto de la resolución de problemas:\n• Representándolos en la recta numérica.\n• Involucrando diferentes conjuntos numéricos (fracciones, decimales y números enteros).",
+   "indicadores": [
+    "Representan las cuatro operaciones con fracciones negativas y decimales negativos en la recta numérica.",
+    "Realizan ejercicios rutinarios que involucren las cuatro operaciones con fracciones y decimales.",
+    "Reconocen la operación matemática adecuada en problemas sencillos para resolverlos.",
+    "Resuelven problemas que involucren la multiplicación y la división de números racionales.",
+    "Utilizan diferente notación simbólica para un número racional (decimal, fraccionaria, mixta)."
+   ],
+   "pagina_oa": 53,
+   "pagina_indicadores": 68
+  },
+  {
+   "id": "8-OA03",
+   "curso": 8,
+   "oa": 3,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Explicar la multiplicación, la división y el proceso de formar potencias de potencias de base natural y exponente natural hasta 3, de manera concreta, pictórica y simbólica.",
+   "indicadores": [
+    "Representan potencias de base y exponente natural hasta 3 con material concreto, como candados con clave de dígitos, trompo poligonal con números, dados didácticos, diagramas de árbol, etc.",
+    "Representan pictóricamente la multiplicación de potencias de igual base o de igual exponente natural hasta 3.",
+    "Representan la división de potencias de igual base o de igual exponente natural hasta 3.",
+    "Descubren, comunican y aplican las propiedades de la multiplicación y división de potencias, incluyendo el significado del exponente cero, en forma pictórica o simbólica.",
+    "Representan la potencia de potencias de manera concreta (combinación de máquinas que amplifican imágenes).",
+    "Relacionan situaciones reales con multiplicación, división y potencias de potencias.",
+    "Resuelven ejercicios rutinarios, aplicando la multiplicación, la división y la potenciación de potencias."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 69
+  },
+  {
+   "id": "8-OA04",
+   "curso": 8,
+   "oa": 4,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Mostrar que comprenden las raíces cuadradas de números naturales:\n• Estimándolas de manera intuitiva.\n• Representándolas de manera concreta, pictórica y simbólica.\n• Aplicándolas en situaciones geométricas y en la vida diaria.",
+   "indicadores": [
+    "Estiman en cm, hasta el primer decimal, el largo de un cuadrado cuya área en cm² no tiene un número cuadrado, y comparan la estimación con multiplicación por sí mismo, utilizando la calculadora.",
+    "Ubican la posición aproximada de raíces no exactas en la recta numérica.",
+    "Resuelven problemas de transformación de rectángulos (u otras figuras 2D) en cuadrados del mismo contenido del área, calculando el lado del cuadrado.",
+    "Calculan el perímetro en situaciones de la vida diaria que involucran cuadrados; por ejemplo: áreas de deporte, escenarios, parques, etc.",
+    "Aplican la raíz cuadrada en la solución de problemas de la vida cotidiana o de ciencias."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 69
+  },
+  {
+   "id": "8-OA05",
+   "curso": 8,
+   "oa": 5,
+   "eje": "Números",
+   "familia": "numeros",
+   "unidad": 1,
+   "texto": "Resolver problemas que involucran variaciones porcentuales en contextos diversos, usando representaciones pictóricas y registrando el proceso de manera simbólica; por ejemplo: el interés anual del ahorro.",
+   "indicadores": [
+    "Relacionan porcentajes rebajados y aumentados con situaciones reales; por ejemplo: ofertas de venta, aumento del sueldo, inflación, etc.",
+    "Identifican, en expresiones de la vida diaria, los tres términos involucrados en el cálculo porcentual: el porcentaje, el valor inicial que corresponde al porcentaje y el valor que corresponde a la base.",
+    "Expresan porcentajes aumentados o rebajados con números decimales y viceversa; por ejemplo: un aumento de 15% es equivalente a multiplicar el valor inicial por 1,15; la rebaja de 12% es equivalente a multiplicar el valor inicial por 0,88, etc.",
+    "Determinan el porcentaje de promociones; por ejemplo: “lleve 4 – pague 3”, etc.",
+    "Comparan críticamente varias ofertas de la compra en cuotas y calculan el costo total de la compra."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 70
+  },
+  {
+   "id": "8-OA06",
+   "curso": 8,
+   "oa": 6,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Mostrar que comprenden las operaciones de expresiones algebraicas:\n• Representándolas de manera pictórica y simbólica.\n• Relacionándolas con el área de cuadrados, rectángulos y volúmenes de paralelepípedos.\n• Determinando formas factorizadas.",
+   "indicadores": [
+    "Modelan concreta o pictóricamente (área de rectángulos) la propiedad distributiva de la multiplicación sobre la suma: (a + b) • c = ac + bc, (a + b) • (c + d) = ac + ad + bc + bd.",
+    "Transforman productos en sumas y sumas en productos, en ejercicios rutinarios.",
+    "Elaboran expresiones algebraicas a base de composiciones de áreas y perímetros de figuras 2D.",
+    "Representan composiciones de áreas y perímetros de figuras 2D, basándose en expresiones algebraicas.",
+    "Desarrollan y reducen términos algebraicos que incluyen sumas y productos, en ejercicios rutinarios."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 102
+  },
+  {
+   "id": "8-OA07",
+   "curso": 8,
+   "oa": 7,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Mostrar que comprenden la noción de función por medio de un cambio lineal:\n• Utilizando tablas.\n• Usando metáforas de máquinas.\n• Estableciendo reglas entre x e y.\n• Representando de manera gráfica (plano cartesiano, diagramas de venn), de manera manual y/o con software educativo.",
+   "indicadores": [
+    "Elaboran, completan y analizan tablas de valores y gráficos, y descubren que todos los pares de valores tienen el mismo cociente (“constante de proporcionalidad”).",
+    "Descubren el concepto de función mediante la relación de proporcionalidad directa.",
+    "Descubren que la inclinación (pendiente) de la gráfica depende de la constante de la proporcionalidad.",
+    "Representan la noción de función de manera concreta (utilizando metáforas de máquinas), pictórica o simbólica.",
+    "Elaboran las tablas de valores y gráficos correspondientes, basados en ecuaciones de funciones lineales f(x) = a • x (y = a ∙ x).",
+    "Representan la linealidad f(kx) = kf(x) y f(x1 + x2) = f(x1) + f(x2) en tablas y gráficos.",
+    "Identifican la pendiente del gráfico Δy Δx de la función f(x) = a • x con el factor a.",
+    "Verifican que las coordenadas de puntos pertenecientes al gráfico son soluciones de la ecuación f(x) = a • x.",
+    "Modelan situaciones de la vida cotidiana o de ciencias con funciones lineales."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 102
+  },
+  {
+   "id": "8-OA08",
+   "curso": 8,
+   "oa": 8,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Modelar situaciones de la vida diaria y de otras asignaturas, usando ecuaciones lineales de la forma: ax = b; x a = b, a ≠ 0; ax + b = c; x a + b = c; ax = b + cx; a (x + b) = c; ax + b = cx + d (a, b, c, d, e P Q).",
+   "indicadores": [
+    "Representan pictóricamente, mediante balanzas, ecuaciones de la forma: ax = b; x a = b; a ≠ 0; ax + b = c; x a + b = c; ax = b + cx; a(x + b) = c; ax + b = cx + d.",
+    "Identifican las actividades “agregar a la balanza” con la adición y “sacar de la balanza” con la sustracción.",
+    "Modelan transformaciones equivalentes con actividades que mantienen el equilibrio de la balanza.",
+    "Modelan situaciones que requieren de una ecuación o inecuación para responder a un problema.",
+    "Resuelven ecuaciones de la forma: ax = b; x a = b; a ≠ 0; ax + b = c; x a + b = c; ax = b + cx; a(x + b) = c; ax + b = cx + d en ejercicios rutinarios.",
+    "Resuelven problemas cotidianos, utilizando ecuaciones e inecuaciones."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 103
+  },
+  {
+   "id": "8-OA09",
+   "curso": 8,
+   "oa": 9,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Resolver inecuaciones lineales con coeficientes racionales en el contexto de la resolución de problemas, por medio de representaciones gráficas, simbólicas, de manera manual y/o con software educativo.",
+   "indicadores": [
+    "Representan inecuaciones de manera concreta (balanzas en estado de desequilibrio), pictórica o simbólica.",
+    "Reconocen que una transformación equivalente de una inecuación no debe alterar el sentido de la desigualdad.",
+    "Verifican en la recta numérica que la multiplicación (división) de una inecuación con un número negativo invierte el sentido de los símbolos <,>.",
+    "Resuelven inecuaciones de la forma ax + b < c o ax + b > c en ejercicios rutinarios.",
+    "Resuelven problemas de la vida cotidiana que tienen una base fija y cambio constante, mediante ecuaciones e inecuaciones de la forma mencionada."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 103
+  },
+  {
+   "id": "8-OA10",
+   "curso": 8,
+   "oa": 10,
+   "eje": "Álgebra y funciones",
+   "familia": "algebra",
+   "unidad": 2,
+   "texto": "Mostrar que comprenden la función afín:\n• Generalizándola como la suma de una constante con una función lineal.\n• Trasladando funciones lineales en el plano cartesiano.\n• Determinando el cambio constante de un intervalo a otro, de manera gráfica y simbólica, de manera manual y/o con software educativo.\n• Relacionándola con el interés simple.\n• Utilizándola para resolver problemas de la vida diaria y de otras asignaturas.",
+   "indicadores": [
+    "Representan, completan y corrigen tablas y gráficos pertenecientes a cambios con una base fija y tasa de cambio constante.",
+    "Elaboran, basados en los gráficos, la ecuación de la función afín: f(x) = a • x + b.",
+    "Determinan las regiones en el plano cartesiano cuyos puntos p(x,y) representan soluciones (x,y) de las inecuaciones: y <a • x + b o y > a • x + b.",
+    "Diferencian modelos afines, lineales y de proporcionalidad inversa.",
+    "Modelan situaciones de la vida diaria o de ciencias con funciones afines.",
+    "Identifican, en la ecuación funcional, el factor a con la pendiente ∆y ∆y de la recta y el sumando b con el segmento entre el punto de intersección del gráfico con el eje vertical y el origen o(0,0)",
+    "Elaboran gráficos de funciones afines a y b dadas o con dos puntos dados y verifican que las coordenadas de puntos pertenecientes al gráfico son soluciones de la ecuación f(x) = a • x + b.",
+    "Resuelven problemas de la vida diaria o de ciencias que involucran el cambio constante expresado mediante ecuaciones recursivas de la forma f(x + 1) – f(x) = c."
+   ],
+   "pagina_oa": 54,
+   "pagina_indicadores": 104
+  },
+  {
+   "id": "8-OA11",
+   "curso": 8,
+   "oa": 11,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Desarrollar las fórmulas para encontrar el área de superficies y el volumen de prismas rectos con diferentes bases y cilindros:\n• Estimando de manera intuitiva área de superficie y volumen.\n• Desplegando la red de prismas rectos para encontrar la fórmula del área de superficie aplicando las aproximaciones del perímetro y del área en la resolución de problemas.\n• Aplicando las aproximaciones del perímetro y del área en la resolución de problemas.\n• Aplicando las fórmulas a la resolución de problemas geométricos y de la vida diaria.",
+   "indicadores": [
+    "Arman y despliegan cajas de forma de prismas rectos.",
+    "Reconocen que las áreas laterales de todos los prismas rectos son rectángulos.",
+    "Elaboran redes de prismas rectos de diferentes bases y calculan las áreas de las superficies.",
+    "Resuelven problemas cotidianos que involucran el volumen y el área de prismas rectos.",
+    "Reconocen en forma intuitiva que los prismas a base de polígonos regulares se acercan a cilindros si se aumenta el número de los lados del prisma.",
+    "Confeccionan de manera concreta modelos de cilindros y los comparan con modelos o dibujos de prismas a base de polígonos regulares.",
+    "Transfieren la fórmula del volumen de un cubo para determinar la fórmula del volumen de un cilindro.",
+    "Calculan el área de cilindros en ejercicios rutinarios.",
+    "Resuelven problemas cotidianos y de ciencias relacionados con el área de la superficie y el volumen de cilindros."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 140
+  },
+  {
+   "id": "8-OA12",
+   "curso": 8,
+   "oa": 12,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Explicar, de manera concreta, pictórica y simbólica, la validez del teorema de Pitágoras y aplicar a la resolución de problemas geométricos y de la vida cotidiana, de manera manual y/o con software educativo.",
+   "indicadores": [
+    "Descubren el teorema de Pitágoras concreta o pictóricamente, mediante descomposición o composición de cuadrados y triángulos rectángulos.",
+    "Dibujan triángulos rectángulos con los cuadrados respectivos encima los catetos y la hipotenusa, y verifican la validez del teorema de Pitágoras.",
+    "Reconocen que con dos lados del triángulo rectángulo dados, se puede calcular el tercer lado.",
+    "Despejan algebraicamente la fórmula c2 = a 2 + b2 para cualquier variable.",
+    "Estiman o calculan correctamente con la calculadora, las raíces cuadradas que resultan al aplicar el teorema de Pitágoras.",
+    "Verifican con las medidas dadas de un triángulo si es rectángulo o no.",
+    "Calculan el largo del lado faltante para que un triángulo sea rectángulo y lo verifican por construcción, aplicando el teorema de Tales (triángulos inscritos en una semicircunferencia).",
+    "Calculan los componentes perpendiculares de vectores dados.",
+    "Resuelven problemas cotidianos para calcular el largo de lados desconocidos y no accesibles en el plano y en el espacio, determinando primero los triángulos rectángulos respectivos."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 140
+  },
+  {
+   "id": "8-OA13",
+   "curso": 8,
+   "oa": 13,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Describir la posición y el movimiento (traslaciones, rotaciones y reflexiones) de figuras 2D, de manera manual y/o con software educativo, utilizando:\n• Los vectores para la traslación.\n• Los ejes del plano cartesiano como ejes de reflexión.\n• Los puntos del plano para las rotaciones.",
+   "indicadores": [
+    "Realizan traslaciones en el plano con vectores dados.",
+    "Determinan el vector entre la imagen y la pre- imagen de 2 figuras 2D trasladadas y modelan la traslación y la combinación de traslaciones, por medio de vectores y la suma de ellos.",
+    "Reflexionan figuras 2D según los ejes dados, de manera concreta y pictórica.",
+    "Determinan el eje de reflexión entre la imagen y la pre-imagen de dos figuras 2D.",
+    "Reconocen que la rotación por 180° es una reflexión en un punto, llamado punto de simetría.",
+    "Identifican rotaciones, reflexiones y traslaciones en situaciones cotidianas."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 141
+  },
+  {
+   "id": "8-OA14",
+   "curso": 8,
+   "oa": 14,
+   "eje": "Geometría",
+   "familia": "geometria",
+   "unidad": 3,
+   "texto": "Componer rotaciones, traslaciones y reflexiones en el plano cartesiano y en el espacio, de manera manual y/o con software educativo, y aplicar a las simetrías de polígonos y poliedros, y a la resolución de problemas geométricos relacionados con el arte.",
+   "indicadores": [
+    "Realizan diferentes combinaciones de traslaciones, reflexiones y rotaciones y reconocen las propiedades.",
+    "Realizan teselados con figuras 2D, según los patrones dados.",
+    "Identifican patrones de teselados dados, descubriendo experimentalmente las propiedades de la congruencia; es decir, la conservación de la medida de segmentos y de ángulos.",
+    "Reconocen transformaciones isométricas dadas en el plano, identificando puntos importantes, como vector de traslación, centro de rotación, ángulo de rotación, eje o punto de reflexión."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 141
+  },
+  {
+   "id": "8-OA15",
+   "curso": 8,
+   "oa": 15,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Mostrar que comprenden las medidas de posición, percentiles y cuartiles:\n• Identificando la población que está sobre o bajo el percentil.\n• Representándolas con diagramas, incluyendo el diagrama de cajón, de manera manual y/o con software educativo.\n• Utilizándolas para comparar poblaciones.",
+   "indicadores": [
+    "Organizan y agrupan datos en tablas o esquemas para formar distribuciones de frecuencias.",
+    "Calculan, describen e interpretan las medidas de posición (cuartiles y percentiles).",
+    "Representan las medidas de posición por medio de diagramas de cajón.",
+    "Reconocen cuándo es adecuado utilizar alguna de las medidas para analizar una muestra.",
+    "Comparan muestras de poblaciones, utilizando algunas de las medidas de tendencia."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 171
+  },
+  {
+   "id": "8-OA16",
+   "curso": 8,
+   "oa": 16,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Evaluar la forma en que los datos están presentados:\n• Comparando la información de los mismos datos representada en distintos tipos de gráficos para determinar fortalezas y debilidades de cada uno.\n• Representándolas con diagramas, incluyendo el diagrama de cajón, de manera manual y/o con software educativo.\n• Detectando manipulaciones de gráficos para representar datos.",
+   "indicadores": [
+    "Comparan información recolectada con su respectivo gráfico y hacen inferencias a partir de ella.",
+    "Determinan cuándo un gráfico representa la muestra y cuándo no.",
+    "Comparan muestras de poblaciones con distintos gráficos y estiman cuál representa mejor la información.",
+    "Explican la elección de tipos de gráficos para representar determinada información.",
+    "Explican de manera adecuada cuándo hay manipulación de la información y de su representación."
+   ],
+   "pagina_oa": 55,
+   "pagina_indicadores": 171
+  },
+  {
+   "id": "8-OA17",
+   "curso": 8,
+   "oa": 17,
+   "eje": "Probabilidad y estadística",
+   "familia": "datos",
+   "unidad": 4,
+   "texto": "Explicar el principio combinatorio multiplicativo:\n• A partir de situaciones concretas.\n• Representándolo con tablas y árboles regulares, de manera manual y/o con software educativo.\n• Utilizándolo para calcular la probabilidad de un evento compuesto.",
+   "indicadores": [
+    "Simulan experimentos que involucran elecciones al azar equiprobables reiteradas (de pocos pasos) y describen pictóricamente los resultados, vía árboles; por ejemplo: en situaciones como componer menús o tenidas mediante elecciones sucesivas equiprobables de platos y prendas de ropa; o caminos de pocos pasos en un paseo al azar, con elecciones equiprobables entre cada encrucijada con 2, 3 o 4 opciones.",
+    "Simulan experimentos que involucran elecciones al azar equiprobables reiteradas (de pocos pasos)."
+   ],
+   "pagina_oa": 56,
+   "pagina_indicadores": 171
+  }
+ ]
+}

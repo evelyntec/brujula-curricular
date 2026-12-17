@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brújula curricular · Matemática de 5° a 8° básico</title>
+  <meta name="description" content="Encuentra los Objetivos de Aprendizaje de Matemática de 5° a 8° básico, sus indicadores de evaluación y cómo progresa cada tema curso a curso.">
+  <meta name="theme-color" content="#0f2b26">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --fondo: #0f2b26; --fondo-2: #0a201c; --superficie: #143630; --superficie-2: #1b4239;
+      --linea: rgba(239,235,221,.14); --linea-fuerte: rgba(239,235,221,.32);
+      --tiza: #efebdd; --tiza-2: #b8c7bf; --amarillo: #f4d35e; --fosforo: #67e8cf; --coral: #ff9474;
+      --texto-boton: #10251f; --cuadricula: transparent; --codigo-fondo: #0b1f1b;
+      --fuente: "Bricolage Grotesque", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+      --c5: #67e8cf; --c6: #f4d35e; --c7: #ff9474; --c8: #b9a5ff;
+      color-scheme: dark;
+    }
+    :root[data-tema="cuaderno"] {
+      --fondo: #eef3ef; --fondo-2: #e3ebe6; --superficie: #ffffff; --superficie-2: #f3f7f4;
+      --linea: rgba(18,48,42,.14); --linea-fuerte: rgba(18,48,42,.34);
+      --tiza: #12302a; --tiza-2: #46625a; --amarillo: #9a6a00; --fosforo: #0a7a66; --coral: #c0462a;
+      --texto-boton: #ffffff; --cuadricula: rgba(10,122,102,.08); --codigo-fondo: #12302a;
+      --c5: #0a7a66; --c6: #9a6a00; --c7: #c0462a; --c8: #5b45b8;
+      color-scheme: light;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 1rem; }
+    body {
+      margin: 0; min-height: 100svh; color: var(--tiza); font-family: var(--fuente);
+      font-size: clamp(1rem, .96rem + .2vw, 1.0625rem); line-height: 1.55;
+      background-color: var(--fondo);
+      background-image: linear-gradient(var(--cuadricula) 1px, transparent 1px), linear-gradient(90deg, var(--cuadricula) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    button, input { font: inherit; color: inherit; }
+    button { cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--amarillo); outline-offset: 2px; border-radius: 6px; }
+    .ancho { width: min(1080px, 100% - 2rem); margin-inline: auto; }
+    .oculto { display: none !important; }
+    .solo-lectores { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+    /* Cabecera */
+    .cabecera { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; }
+    .marca { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: inherit; }
+    .marca svg { width: 38px; height: 38px; flex: none; }
+    .marca b { display: block; font-size: 1.05rem; letter-spacing: -.01em; line-height: 1.1; }
+    .marca small { color: var(--tiza-2); font-family: var(--mono); font-size: .72rem; }
+    .acciones { display: flex; gap: .5rem; align-items: center; }
+    .boton-chico { border: 1px solid var(--linea-fuerte); background: transparent; border-radius: 12px; padding: .45rem .75rem; font-size: .85rem; text-decoration: none; color: var(--tiza); display: inline-flex; gap: .4rem; align-items: center; }
+    .boton-chico:hover { border-color: var(--fosforo); color: var(--fosforo); }
+
+    /* Portada y búsqueda */
+    .portada { padding: clamp(1.2rem, 4vw, 3rem) 0 1rem; }
+    h1 { font-size: clamp(2rem, 6.4vw, 3.9rem); line-height: 1; margin: 0 0 .8rem; letter-spacing: -.035em; font-variation-settings: "wdth" 82; font-weight: 750; text-wrap: balance; }
+    h1 em { font-style: normal; color: var(--fosforo); }
+    .bajada { color: var(--tiza-2); max-width: 44rem; margin: 0 0 1.4rem; font-size: 1.08rem; }
+    .buscador { display: flex; gap: .6rem; background: var(--superficie); border: 1px solid var(--linea-fuerte); border-radius: 18px; padding: .5rem; box-shadow: 0 30px 60px -30px rgba(0,0,0,.5); }
+    .buscador:focus-within { border-color: var(--fosforo); }
+    .buscador input { flex: 1; min-width: 0; background: transparent; border: 0; padding: .7rem .8rem; font-size: 1.1rem; outline: none; }
+    .buscador input::placeholder { color: var(--tiza-2); opacity: .8; }
+    .boton { border: 0; border-radius: 13px; background: var(--amarillo); color: var(--texto-boton); font-weight: 700; padding: .7rem 1.2rem; white-space: nowrap; }
+    .boton:hover { filter: brightness(1.08); }
+    .ejemplos { display: flex; flex-wrap: wrap; gap: .5rem; margin: .9rem 0 0; padding: 0; list-style: none; }
+    .ficha { border: 1px solid var(--linea); background: transparent; border-radius: 999px; padding: .35rem .8rem; font-size: .88rem; color: var(--tiza-2); }
+    .ficha:hover { border-color: var(--fosforo); color: var(--fosforo); }
+
+    /* Filtros */
+    .filtros { display: grid; gap: .7rem; margin: 1.4rem 0 .4rem; padding: 1rem; border: 1px solid var(--linea); border-radius: 18px; background: color-mix(in srgb, var(--superficie) 55%, transparent); }
+    .grupo { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+    .grupo > span { font-family: var(--mono); font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--tiza-2); width: 4.2rem; }
+    .opcion { border: 1px solid var(--linea); background: transparent; border-radius: 10px; padding: .32rem .7rem; font-size: .9rem; }
+    .opcion[aria-pressed="true"] { background: var(--fosforo); border-color: var(--fosforo); color: var(--texto-boton); font-weight: 650; }
+    .opcion:hover { border-color: var(--fosforo); }
+    .interruptor { display: inline-flex; align-items: center; gap: .55rem; font-size: .9rem; cursor: pointer; user-select: none; }
+    .interruptor input { appearance: none; width: 2.3rem; height: 1.3rem; border-radius: 99px; background: var(--linea-fuerte); position: relative; margin: 0; cursor: pointer; transition: background .2s; }
+    .interruptor input::after { content: ""; position: absolute; top: 2px; left: 2px; width: calc(1.3rem - 4px); aspect-ratio: 1; border-radius: 50%; background: var(--fondo); transition: translate .2s; }
+    .interruptor input:checked { background: var(--fosforo); }
+    .interruptor input:checked::after { translate: 1rem 0; }
+
+    /* Estado */
+    .estado { font-family: var(--mono); font-size: .8rem; color: var(--tiza-2); margin: 1.1rem 0 .6rem; min-height: 1.3em; }
+    .estado b { color: var(--fosforo); font-weight: 600; }
+
+    /* Explicación con IA */
+    .explicacion { border: 1px solid var(--fosforo); border-radius: 18px; background: var(--codigo-fondo); color: #efebdd; padding: 1.1rem 1.2rem 1rem; margin-bottom: 1.1rem; }
+    .explicacion header { display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; font-family: var(--mono); font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; color: #67e8cf; margin-bottom: .6rem; }
+    .explicacion header span:last-child { color: #b8c7bf; text-transform: none; letter-spacing: 0; }
+    .explicacion p { margin: 0; white-space: pre-wrap; font-size: 1.05rem; }
+    .explicacion footer { margin-top: .8rem; font-size: .8rem; color: #b8c7bf; }
+    .cursor { display: inline-block; width: .55em; height: 1.05em; background: #67e8cf; vertical-align: -.18em; animation: parpadeo 1s steps(1) infinite; }
+    @keyframes parpadeo { 50% { opacity: 0; } }
+    .cita { border: 0; border-radius: 7px; padding: .05rem .4rem; font-family: var(--mono); font-size: .82em; font-weight: 600; background: #67e8cf; color: #10251f; }
+    .cita:hover { background: #f4d35e; }
+
+    /* Transparencia */
+    .transparencia { border: 1px dashed var(--linea-fuerte); border-radius: 18px; padding: 1rem 1.2rem; margin-bottom: 1.1rem; font-size: .92rem; }
+    .transparencia h2 { font-size: .74rem; font-family: var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--amarillo); margin: 0 0 .6rem; font-weight: 600; }
+    .transparencia ol { margin: 0; padding-left: 1.2rem; display: grid; gap: .35rem; }
+    .transparencia code { font-family: var(--mono); font-size: .85em; background: var(--superficie-2); padding: .05rem .35rem; border-radius: 6px; }
+
+    /* Tarjetas de objetivos */
+    .lista { display: grid; gap: .9rem; }
+    .oa { border: 1px solid var(--linea); border-left: 5px solid var(--tono, var(--fosforo)); border-radius: 16px; background: var(--superficie); padding: 1rem 1.15rem; scroll-margin-top: 1rem; }
+    .oa.destacada { outline: 2px solid var(--amarillo); }
+    .oa[data-curso="5"] { --tono: var(--c5); } .oa[data-curso="6"] { --tono: var(--c6); }
+    .oa[data-curso="7"] { --tono: var(--c7); } .oa[data-curso="8"] { --tono: var(--c8); }
+    .oa__cab { display: flex; flex-wrap: wrap; gap: .45rem .6rem; align-items: center; margin-bottom: .55rem; }
+    .oa__codigo { font-family: var(--mono); font-weight: 600; font-size: .86rem; background: var(--tono); color: var(--texto-boton); border-radius: 8px; padding: .12rem .55rem; }
+    :root:not([data-tema="cuaderno"]) .oa__codigo { color: #10251f; }
+    .oa__meta { font-size: .84rem; color: var(--tiza-2); }
+    .oa__texto { margin: 0; font-size: 1.04rem; }
+    .oa__texto + ul { margin: .4rem 0 0; padding-left: 1.2rem; display: grid; gap: .15rem; }
+    .oa details { margin-top: .7rem; border-top: 1px solid var(--linea); padding-top: .55rem; }
+    .oa summary { cursor: pointer; font-size: .9rem; color: var(--fosforo); font-weight: 600; list-style: none; display: flex; align-items: center; gap: .4rem; }
+    .oa summary::-webkit-details-marker { display: none; }
+    .oa summary::before { content: "+"; font-family: var(--mono); display: inline-grid; place-items: center; width: 1.2rem; height: 1.2rem; border: 1px solid currentColor; border-radius: 6px; line-height: 1; }
+    .oa details[open] summary::before { content: "–"; }
+    .oa details ul { margin: .6rem 0 0; padding-left: 1.2rem; display: grid; gap: .3rem; font-size: .95rem; color: var(--tiza-2); }
+    .oa__fuente { margin: .7rem 0 0; font-size: .78rem; color: var(--tiza-2); font-family: var(--mono); }
+    .oa__puntaje { margin-top: .6rem; display: grid; grid-template-columns: auto 1fr; gap: .2rem .7rem; align-items: center; font-family: var(--mono); font-size: .76rem; color: var(--tiza-2); }
+    .barra { height: 6px; border-radius: 99px; background: var(--linea); overflow: hidden; }
+    .barra i { display: block; height: 100%; background: var(--amarillo); border-radius: 99px; }
+
+    /* Progresión */
+    .progresion { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; align-items: start; }
+    .columna > h2 { font-size: 1rem; margin: 0 0 .6rem; display: flex; align-items: center; gap: .5rem; }
+    .columna > h2::before { content: ""; width: .8rem; height: .8rem; border-radius: 50%; background: var(--tono); }
+    .columna[data-curso="5"] { --tono: var(--c5); } .columna[data-curso="6"] { --tono: var(--c6); }
+    .columna[data-curso="7"] { --tono: var(--c7); } .columna[data-curso="8"] { --tono: var(--c8); }
+    .columna .lista { gap: .6rem; }
+    .columna .oa { padding: .8rem .85rem; }
+    .columna .oa__texto, .columna .oa__texto + ul { font-size: .93rem; }
+    .columna .oa__meta { width: 100%; }
+    .vacio { border: 1px dashed var(--linea); border-radius: 14px; padding: .8rem; color: var(--tiza-2); font-size: .88rem; }
+    .aviso { border: 1px dashed var(--linea-fuerte); border-radius: 16px; padding: 1.2rem; color: var(--tiza-2); }
+    .aviso b { color: var(--tiza); }
+
+    footer.pie { margin: 3rem 0 2rem; padding-top: 1.2rem; border-top: 1px solid var(--linea); font-size: .84rem; color: var(--tiza-2); display: grid; gap: .4rem; }
+    footer.pie a { color: var(--fosforo); }
+
+    .activa h1 { font-size: clamp(1.5rem, 3.6vw, 2.2rem); }
+    .activa .bajada, .activa .ejemplos { display: none; }
+    .activa .portada { padding-top: .6rem; }
+    .boton-chico { white-space: nowrap; }
+    @media (max-width: 860px) { .progresion { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) {
+      .progresion { grid-template-columns: 1fr; }
+      .buscador { flex-direction: column; } .boton { width: 100%; }
+      .grupo > span { width: 100%; } .marca small { display: none; } .boton-chico { padding: .4rem .55rem; font-size: .8rem; }
+    }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="ancho">
+    <header class="cabecera">
+      <a class="marca" href="./" aria-label="Brújula curricular, inicio">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M24 7v4M24 37v4M7 24h4M37 24h4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M30.5 17.5 27 27l-9.5 3.5L21 21z" fill="#f4d35e"/><path d="M30.5 17.5 21 21l6 6z" fill="#67e8cf"/><circle cx="24" cy="24" r="1.8" fill="#10251f"/></svg>
+        <span><b>Brújula curricular</b><small>Matemática · 5° a 8° básico</small></span>
+      </a>
+      <div class="acciones">
+        <button class="boton-chico" id="tema" type="button" aria-pressed="false">Modo cuaderno</button>
+        <a class="boton-chico" href="https://evelyntec.com/#proyectos">evelyntec.com</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="portada" aria-labelledby="titulo">
+        <h1 id="titulo">¿Qué dice el currículum sobre <em id="palabra">fracciones</em>?</h1>
+        <p class="bajada">Escribe un tema o una pregunta y encuentra los Objetivos de Aprendizaje de Matemática de 5° a 8° básico, con sus indicadores de evaluación y la página del programa oficial.</p>
+        <form class="buscador" id="formulario" role="search">
+          <label class="solo-lectores" for="q">Tema o pregunta</label>
+          <input id="q" name="q" type="search" maxlength="240" autocomplete="off" placeholder="Ej.: porcentajes en 7°, regla de tres, teorema de Pitágoras…">
+          <button class="boton" type="submit">Buscar</button>
+        </form>
+        <ul class="ejemplos" id="ejemplos" aria-label="Ejemplos de búsqueda"></ul>
+
+        <div class="filtros" aria-label="Filtros">
+          <div class="grupo" id="cursos" role="group" aria-label="Curso"><span>Curso</span></div>
+          <div class="grupo" id="ejes" role="group" aria-label="Eje"><span>Eje</span></div>
+          <div class="grupo"><span>Vista</span>
+            <button class="opcion" type="button" id="vista-buscar" aria-pressed="true">Objetivos</button>
+            <button class="opcion" type="button" id="vista-progresion" aria-pressed="false">Progresión 5° → 8°</button>
+            <label class="interruptor" style="margin-left:auto"><input type="checkbox" id="transparente"> Ver cómo busca</label>
+          </div>
+        </div>
+      </section>
+
+      <p class="estado" id="estado" aria-live="polite"></p>
+      <section class="transparencia oculto" id="transparencia" aria-label="Cómo se obtuvo este resultado"></section>
+      <section class="explicacion oculto" id="explicacion" aria-live="polite" aria-label="Explicación"></section>
+      <section id="resultados" aria-label="Resultados"></section>
+    </main>
+
+    <footer class="pie">
+      <span id="fuente"></span>
+      <span>Herramienta no oficial, creada con fines educativos. Ante cualquier diferencia, vale el texto publicado por el Ministerio de Educación en <a href="https://www.curriculumnacional.cl" target="_blank" rel="noopener">curriculumnacional.cl</a>.</span>
+      <span>Un proyecto de Evelyn Álvarez · <a href="https://evelyntec.com">evelyntec.com</a></span>
+    </footer>
+  </div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const crear = (etiqueta, clase, texto) => { const e = document.createElement(etiqueta); if (clase) e.className = clase; if (texto != null) e.textContent = texto; return e; };
+  const EJEMPLOS = ["fracciones", "porcentajes en 7°", "regla de tres", "números negativos", "teorema de Pitágoras", "ecuaciones", "probabilidad con dados", "área del círculo", "gráficos"];
+  const PALABRAS = ["fracciones", "ecuaciones", "porcentajes", "ángulos", "probabilidad", "potencias", "funciones"];
+  const CURSOS = [[null, "Todos"], [5, "5°"], [6, "6°"], [7, "7°"], [8, "8°"]];
+  const EJES = [[null, "Todos"], ["numeros", "Números"], ["algebra", "Álgebra"], ["geometria", "Geometría"], ["medicion", "Medición"], ["datos", "Datos y probabilidad"]];
+  const estado = { q: "", curso: null, eje: null, vista: "buscar", transparente: false, ia: false, total: 87 };
+  let turno = 0, corte = null;
+
+  // ----- Tema claro / oscuro -----
+  const guardar = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };
+  const leer = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  function ponerTema(cuaderno) {
+    document.documentElement.toggleAttribute("data-tema", cuaderno);
+    if (cuaderno) document.documentElement.setAttribute("data-tema", "cuaderno");
+    $("tema").textContent = cuaderno ? "Modo pizarra" : "Modo cuaderno";
+    $("tema").setAttribute("aria-pressed", String(cuaderno));
+  }
+  ponerTema(leer("brujula-tema") === "cuaderno");
+  $("tema").addEventListener("click", () => { const c = document.documentElement.getAttribute("data-tema") !== "cuaderno"; ponerTema(c); guardar("brujula-tema", c ? "cuaderno" : "pizarra"); });
+
+  // ----- Controles -----
+  function botones(contenedor, opciones, clave) {
+    opciones.forEach(([valor, nombre]) => {
+      const b = crear("button", "opcion", nombre); b.type = "button"; b.dataset.valor = valor ?? "";
+      b.addEventListener("click", () => { estado.q = $("q").value.trim(); estado[clave] = valor; ejecutar(); });
+      contenedor.appendChild(b);
+    });
+  }
+  botones($("cursos"), CURSOS, "curso");
+  botones($("ejes"), EJES, "eje");
+  EJEMPLOS.forEach(t => { const li = crear("li"); const b = crear("button", "ficha", t); b.type = "button"; b.addEventListener("click", () => { $("q").value = t; estado.q = t; estado.curso = null; estado.eje = null; ejecutar(true, true); }); li.appendChild(b); $("ejemplos").appendChild(li); });
+  $("formulario").addEventListener("submit", e => { e.preventDefault(); estado.q = $("q").value.trim(); ejecutar(true, true); });
+  $("vista-buscar").addEventListener("click", () => { estado.q = $("q").value.trim(); estado.vista = "buscar"; ejecutar(); });
+  $("vista-progresion").addEventListener("click", () => { estado.q = $("q").value.trim(); estado.vista = "progresion"; ejecutar(); });
+  $("transparente").addEventListener("change", e => { estado.transparente = e.target.checked; ejecutar(false); });
+
+  let i = 0;
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setInterval(() => { if (!estado.q) $("palabra").textContent = PALABRAS[++i % PALABRAS.length]; }, 2600);
+
+  function marcar() {
+    document.querySelectorAll("#cursos .opcion").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.valor === String(estado.curso ?? ""))));
+    document.querySelectorAll("#ejes .opcion").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.valor === String(estado.eje ?? ""))));
+    $("vista-buscar").setAttribute("aria-pressed", String(estado.vista === "buscar"));
+    $("vista-progresion").setAttribute("aria-pressed", String(estado.vista === "progresion"));
+    $("transparente").checked = estado.transparente;
+    if (estado.q) $("palabra").textContent = estado.q.length > 28 ? "este tema" : estado.q.replace(/[¿?]/g, "");
+  }
+  function direccion() {
+    const p = new URLSearchParams();
+    if (estado.q) p.set("q", estado.q);
+    if (estado.curso) p.set("curso", estado.curso);
+    if (estado.eje) p.set("eje", estado.eje);
+    if (estado.vista === "progresion") p.set("vista", "progresion");
+    history.replaceState(null, "", p.toString() ? "?" + p : location.pathname);
+  }
+
+  // ----- Tarjeta de un objetivo -----
+  function tarjeta(oa, opciones = {}) {
+    const art = crear("article", "oa"); art.id = "oa-" + oa.id; art.dataset.curso = oa.curso;
+    const cab = crear("div", "oa__cab");
+    cab.append(crear("span", "oa__codigo", `${oa.curso}° básico · OA ${oa.oa}`), crear("span", "oa__meta", `${oa.eje} · Unidad ${oa.unidad}`));
+    art.appendChild(cab);
+    const [principal, ...puntos] = oa.texto.split("\n• ");
+    art.appendChild(crear("p", "oa__texto", principal));
+    if (puntos.length) { const ul = crear("ul"); puntos.forEach(p => ul.appendChild(crear("li", null, p))); art.appendChild(ul); }
+    const det = crear("details"); det.appendChild(crear("summary", null, `Indicadores de evaluación (${oa.indicadores.length})`));
+    const ul = crear("ul"); oa.indicadores.forEach(t => ul.appendChild(crear("li", null, t))); det.appendChild(ul); art.appendChild(det);
+    if (!opciones.compacta) art.appendChild(crear("p", "oa__fuente", `Fuente: Programa de Estudio de Matemática ${oa.curso}° básico (Mineduc), pág. ${oa.pagina_oa} y ${oa.pagina_indicadores} del PDF`));
+    if (estado.transparente && oa.puntaje != null && opciones.maximo) {
+      const caja = crear("div", "oa__puntaje");
+      const barra = crear("div", "barra"); const relleno = crear("i"); relleno.style.width = Math.max(4, Math.round(oa.puntaje / opciones.maximo * 100)) + "%"; barra.appendChild(relleno);
+      caja.append(crear("span", null, "relevancia " + oa.puntaje.toFixed(2)), barra);
+      if (oa.coincidencias.length) { caja.append(crear("span", null, "coincide en"), crear("span", null, oa.coincidencias.join(" · "))); }
+      art.appendChild(caja);
+    }
+    return art;
+  }
+
+  // ----- Panel "cómo busca" -----
+  function transparencia(pasos) {
+    const caja = $("transparencia"); caja.replaceChildren();
+    if (!estado.transparente || !pasos) { caja.classList.add("oculto"); return; }
+    caja.classList.remove("oculto");
+    caja.appendChild(crear("h2", null, "Cómo se obtuvo este resultado"));
+    const ol = crear("ol");
+    pasos.forEach(partes => { const li = crear("li"); partes.forEach(p => li.append(typeof p === "string" ? p : crear("code", null, p.codigo))); ol.appendChild(li); });
+    caja.appendChild(ol);
+  }
+
+  // ----- Explicación con IA (llega palabra por palabra) -----
+  function pintarExplicacion(p, texto, terminado) {
+    p.replaceChildren();
+    const patron = /\[(\d)°\s?·\s?OA\s?(\d{1,2})\]/g; let ultimo = 0, m;
+    while ((m = patron.exec(texto))) {
+      p.append(texto.slice(ultimo, m.index));
+      const id = `${m[1]}-OA${m[2].padStart(2, "0")}`;
+      const b = crear("button", "cita", `${m[1]}°·OA${m[2]}`); b.type = "button"; b.title = "Ver este objetivo";
+      b.addEventListener("click", () => { const t = $("oa-" + id); if (!t) return; document.querySelectorAll(".oa.destacada").forEach(x => x.classList.remove("destacada")); t.classList.add("destacada"); t.scrollIntoView({ block: "center" }); });
+      p.append(b); ultimo = patron.lastIndex;
+    }
+    p.append(texto.slice(ultimo).replace(/\*\*/g, ""));
+    if (!terminado) p.append(crear("span", "cursor"));
+  }
+  async function explicar(pregunta, resultados, miTurno, pasos) {
+    const caja = $("explicacion"); caja.replaceChildren(); caja.classList.add("oculto");
+    if (!estado.ia || !pregunta || !resultados.length) return;
+    caja.classList.remove("oculto");
+    const cab = crear("header"); const detalle = crear("span", null, "redactando…"); cab.append(crear("span", null, "Explicación"), detalle);
+    const p = crear("p"); pintarExplicacion(p, "", false);
+    const pie = crear("footer", null, "Redactada con IA a partir de los objetivos de abajo. Puede equivocarse: el texto oficial es el de las tarjetas.");
+    caja.append(cab, p, pie);
+    corte = new AbortController();
+    let texto = "";
+    try {
+      const r = await fetch("api/explicar", { method: "POST", headers: { "Content-Type": "application/json" }, signal: corte.signal,
+        body: JSON.stringify({ pregunta, ids: resultados.slice(0, 5).map(o => o.id) }) });
+      if (!r.ok) { const j = await r.json().catch(() => ({})); throw new Error(j.error || "La explicación no está disponible en este momento."); }
+      const lector = r.body.getReader(); const deco = new TextDecoder(); let resto = "";
+      for (;;) {
+        const { value, done } = await lector.read(); if (done) break;
+        resto += deco.decode(value, { stream: true });
+        const bloques = resto.split("\n\n"); resto = bloques.pop();
+        for (const bloque of bloques) {
+          const ev = (bloque.match(/^event: (.+)$/m) || [])[1]; const dato = (bloque.match(/^data: (.+)$/m) || [])[1];
+          if (!ev || !dato || miTurno !== turno) continue;
+          const d = JSON.parse(dato);
+          if (ev === "texto") { texto += d.t; pintarExplicacion(p, texto, false); }
+          if (ev === "error") throw new Error(d.error);
+          if (ev === "fin") {
+            pintarExplicacion(p, texto, true); detalle.textContent = "lista";
+            if (pasos) { pasos.push(["Redactar: el modelo ", { codigo: d.modelo }, ` recibió solo los ${Math.min(5, resultados.length)} objetivos más relevantes y respondió en `, { codigo: d.ms + " ms" }, "."]); transparencia(pasos); }
+          }
+        }
+      }
+      if (miTurno === turno && !texto) throw new Error("La explicación no está disponible en este momento.");
+    } catch (e) {
+      if (e.name === "AbortError" || miTurno !== turno) return;
+      p.replaceChildren(texto ? texto + " …" : ""); detalle.textContent = "no disponible";
+      pie.textContent = e.message + " La búsqueda de objetivos funciona igual.";
+    }
+  }
+
+  // ----- Búsqueda -----
+  async function ejecutar(conIA = true, bajar = false) {
+    const miTurno = ++turno; if (corte) corte.abort();
+    marcar(); direccion();
+    document.body.classList.toggle("activa", Boolean(estado.q || estado.curso || estado.eje));
+    if (bajar && estado.q) requestAnimationFrame(() => $("formulario").scrollIntoView({ block: "start" }));
+    const zona = $("resultados"); const est = $("estado");
+    const hayFiltro = estado.curso || estado.eje;
+    if (!estado.q && !hayFiltro) {
+      zona.replaceChildren(); $("explicacion").classList.add("oculto"); transparencia(null);
+      est.textContent = `${estado.total} objetivos de aprendizaje listos para consultar. Escribe un tema o elige un curso.`; return;
+    }
+    try {
+      if (estado.vista === "progresion" && estado.q) {
+        const r = await (await fetch("api/progresion?" + new URLSearchParams({ q: estado.q }))).json(); if (miTurno !== turno) return;
+        $("explicacion").classList.add("oculto"); zona.replaceChildren();
+        const total = Object.values(r.cursos).reduce((n, l) => n + l.length, 0);
+        if (!total) { est.textContent = ""; zona.appendChild(sinResultados()); transparencia(null); return; }
+        est.replaceChildren("Progresión de ", crear("b", null, r.tema || estado.q), " de 5° a 8° básico");
+        const maximo = Math.max(...Object.values(r.cursos).flat().map(o => o.puntaje));
+        const rejilla = crear("div", "progresion");
+        [5, 6, 7, 8].forEach(c => {
+          const col = crear("section", "columna"); col.dataset.curso = c; col.appendChild(crear("h2", null, `${c}° básico`));
+          const lista = crear("div", "lista"); const oas = r.cursos[c] || [];
+          if (oas.length) oas.forEach(o => lista.appendChild(tarjeta(o, { compacta: true, maximo }))); else lista.appendChild(crear("p", "vacio", "Sin objetivos directamente relacionados en este curso."));
+          col.appendChild(lista); rejilla.appendChild(col);
+        });
+        zona.appendChild(rejilla);
+        transparencia([["Interpretar: la pregunta se redujo a los términos ", { codigo: r.terminos.join(" · ") || "—" }, "."], ["Buscar: se puntuaron los ", { codigo: String(estado.total) }, " objetivos y se eligieron hasta 3 por curso, en ", { codigo: r.ms + " ms" }, "."], ["Sin IA: esta vista se arma solo con el índice de objetivos."]]);
+        return;
+      }
+      const p = new URLSearchParams({ q: estado.q }); if (estado.curso) p.set("curso", estado.curso); if (estado.eje) p.set("eje", estado.eje);
+      const r = await (await fetch("api/buscar?" + p)).json(); if (miTurno !== turno) return;
+      zona.replaceChildren();
+      if (!r.resultados.length) { est.textContent = ""; $("explicacion").classList.add("oculto"); zona.appendChild(sinResultados()); transparencia(null); return; }
+      const n = r.resultados.length;
+      est.replaceChildren(crear("b", null, String(n)), n === 1 ? " objetivo" : " objetivos", r.modo === "listado" ? " en este filtro" : " más relacionados", r.curso && !estado.curso ? ` · curso detectado: ${r.curso}°` : "", ` · ${r.ms} ms`);
+      const maximo = r.modo === "relevancia" ? r.resultados[0].puntaje : null;
+      const lista = crear("div", "lista"); r.resultados.forEach(o => lista.appendChild(tarjeta(o, { maximo }))); zona.appendChild(lista);
+      const pasos = r.modo === "relevancia" ? [
+        ["Interpretar: la pregunta se redujo a los términos ", { codigo: r.terminos.join(" · ") }, r.curso ? ` y se detectó el curso ${r.curso}°.` : "."],
+        ["Buscar: se puntuaron los objetivos con el algoritmo ", { codigo: "BM25" }, " (el texto oficial pesa más que los indicadores), en ", { codigo: r.ms + " ms" }, " y sin usar IA."],
+      ] : [["Listado directo desde el índice de objetivos, en su orden oficial, en ", { codigo: r.ms + " ms" }, "."]];
+      if (r.modo === "relevancia" && !estado.ia) pasos.push(["Redactar: la explicación con IA no está activada en este servidor."]);
+      transparencia(pasos);
+      if (conIA && r.modo === "relevancia") explicar(estado.q, r.resultados, miTurno, pasos); else if (r.modo !== "relevancia") $("explicacion").classList.add("oculto");
+    } catch (e) {
+      if (miTurno !== turno) return;
+      est.textContent = ""; zona.replaceChildren(crear("p", "aviso", "No se pudo conectar con el servidor. Revisa tu conexión e inténtalo de nuevo."));
+    }
+  }
+  function sinResultados() {
+    const caja = crear("p", "aviso");
+    caja.append(crear("b", null, "No encontré objetivos sobre eso. "), "Prueba con otra palabra (por ejemplo, «fracciones» en vez de «quebrados complicados») o quita los filtros. Esta brújula solo conoce Matemática de 5° a 8° básico.");
+    return caja;
+  }
+
+  // ----- Arranque -----
+  const inicial = new URLSearchParams(location.search);
+  estado.q = (inicial.get("q") || "").slice(0, 240); $("q").value = estado.q;
+  estado.curso = [5, 6, 7, 8].includes(+inicial.get("curso")) ? +inicial.get("curso") : null;
+  estado.eje = EJES.some(e => e[0] === inicial.get("eje")) ? inicial.get("eje") : null;
+  estado.vista = inicial.get("vista") === "progresion" ? "progresion" : "buscar";
+  fetch("api/estado").then(r => r.json()).then(d => {
+    estado.ia = d.ia; estado.total = d.objetivos;
+    $("fuente").textContent = `Fuente: ${d.fuente} ${d.objetivos} objetivos y ${d.indicadores} indicadores de evaluación.`;
+  }).catch(() => {}).finally(() => ejecutar());
+})();
+</script>
+</body>
+</html>
