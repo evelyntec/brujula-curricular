@@ -88,3 +88,13 @@ def test_ip_real_es_la_ultima_de_x_forwarded_for():
         headers = {"x-forwarded-for": "1.2.3.4, 203.0.113.9"}
         client = None
     assert main.ip_de(Falsa()) == "203.0.113.9"
+
+
+def test_cabeceras_de_seguridad():
+    for ruta in ("/", "/api/estado", "/favicon.svg"):
+        r = cliente.get(ruta)
+        assert r.headers["x-frame-options"] == "DENY"
+        assert "frame-ancestors 'none'" in r.headers["content-security-policy"]
+    politica = cliente.get("/").headers["content-security-policy"]
+    assert "script-src 'sha256-" in politica
+    assert "'unsafe-inline'" not in politica.split("script-src")[1].split(";")[0]

@@ -4,6 +4,8 @@ Servidor web: búsqueda local de Objetivos de Aprendizaje y, si hay clave de Gem
 una explicación redactada en vivo que cita solo los objetivos encontrados.
 """
 import asyncio
+import base64
+import hashlib
 import json
 import os
 from contextlib import asynccontextmanager
@@ -141,6 +143,35 @@ bot = telegram_bot.crear_router(buscador, revisar_limites, armar_contexto, codig
 app.include_router(bot)
 
 
+def politica_contenido():
+    pagina = (BASE / "static" / "index.html").read_text(encoding="utf-8")
+    huellas = " ".join(
+        "'sha256-" + base64.b64encode(hashlib.sha256(codigo_js.encode()).digest()).decode() + "'"
+        for codigo_js in re.findall(r"<script>(.*?)</script>", pagina, re.S)
+    )
+    return "; ".join([
+        "default-src 'none'",
+        f"script-src {huellas}",
+        "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
+        "font-src https://fonts.gstatic.com",
+        "img-src 'self' data:",
+        "connect-src 'self'",
+        "base-uri 'none'",
+        "form-action 'self'",
+        "frame-ancestors 'none'",
+    ])
+
+
+CABECERAS = {
+    "Content-Security-Policy": politica_contenido(),
+    "Strict-Transport-Security": "max-age=31536000",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+}
+
+
 @app.middleware("http")
 async def cabeceras(request: Request, call_next):
     respuesta = await call_next(request)
@@ -148,8 +179,7 @@ async def cabeceras(request: Request, call_next):
     if origen in ORIGENES:
         respuesta.headers["Access-Control-Allow-Origin"] = origen
         respuesta.headers["Vary"] = "Origin"
-    respuesta.headers["X-Content-Type-Options"] = "nosniff"
-    respuesta.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
+    respuesta.headers.update(CABECERAS)
     return respuesta
 
 
